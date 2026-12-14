@@ -5,8 +5,28 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-14T07:41:05.804Z",
+  "updatedAt": "2026-12-14T07:54:10.781Z",
   "problems": [
+    {
+      "frontendId": "1541",
+      "title": "Minimum Insertions to Balance a Parentheses String",
+      "slug": "minimum-insertions-to-balance-a-parentheses-string",
+      "problemName": "1541-minimum-insertions-to-balance-a-parentheses-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-insertions-to-balance-a-parentheses-string/",
+      "folderPath": "1541-minimum-insertions-to-balance-a-parentheses-string/",
+      "readmePath": "1541-minimum-insertions-to-balance-a-parentheses-string/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1541-minimum-insertions-to-balance-a-parentheses-string.js",
+          "path": "1541-minimum-insertions-to-balance-a-parentheses-string/1541-minimum-insertions-to-balance-a-parentheses-string.js",
+          "sha": "8b70022a68614e6b7833d3ff1c330e4c6664a8fb",
+          "lastSyncedAt": "2026-12-14T07:54:10.781Z"
+        }
+      ]
+    },
     {
       "frontendId": "2000",
       "title": "Reverse Prefix of Word",
