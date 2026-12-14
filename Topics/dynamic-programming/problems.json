@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-14T08:12:43.668Z",
+  "updatedAt": "2026-12-14T08:12:54.927Z",
   "problems": [
     {
       "frontendId": "5",
@@ -244,6 +244,26 @@
           "path": "0509-fibonacci-number/0509-fibonacci-number.java",
           "sha": "f8277167a3fc715227645db1572641f216fa4bd2",
           "lastSyncedAt": "2026-12-14T08:04:22.457Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "516",
+      "title": "Longest Palindromic Subsequence",
+      "slug": "longest-palindromic-subsequence",
+      "problemName": "0516-longest-palindromic-subsequence",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-palindromic-subsequence/",
+      "folderPath": "0516-longest-palindromic-subsequence/",
+      "readmePath": "0516-longest-palindromic-subsequence/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0516-longest-palindromic-subsequence.cpp",
+          "path": "0516-longest-palindromic-subsequence/0516-longest-palindromic-subsequence.cpp",
+          "sha": "891dcaca879bef5c6f30ac25911be02e31974d32",
+          "lastSyncedAt": "2026-12-14T08:12:54.927Z"
         }
       ]
     },
