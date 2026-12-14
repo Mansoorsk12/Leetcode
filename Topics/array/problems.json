@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T08:07:24.568Z",
+  "updatedAt": "2026-12-14T08:07:35.089Z",
   "problems": [
     {
       "frontendId": "1",
@@ -184,6 +184,26 @@
           "path": "0035-search-insert-position/0035-search-insert-position.java",
           "sha": "7b3834f03a94a78607a8ec160205d67309a1c237",
           "lastSyncedAt": "2026-12-14T07:45:06.007Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "41",
+      "title": "First Missing Positive",
+      "slug": "first-missing-positive",
+      "problemName": "0041-first-missing-positive",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/first-missing-positive/",
+      "folderPath": "0041-first-missing-positive/",
+      "readmePath": "0041-first-missing-positive/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0041-first-missing-positive.java",
+          "path": "0041-first-missing-positive/0041-first-missing-positive.java",
+          "sha": "b7cc916ff1ada31eb71a4be0f21faf077293fe35",
+          "lastSyncedAt": "2026-12-14T08:07:35.089Z"
         }
       ]
     },
