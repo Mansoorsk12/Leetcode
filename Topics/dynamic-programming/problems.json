@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-14T07:56:00.925Z",
+  "updatedAt": "2026-12-14T07:58:08.979Z",
   "problems": [
     {
       "frontendId": "22",
@@ -164,6 +164,26 @@
           "path": "2267-check-if-there-is-a-valid-parentheses-string-path/2267-check-if-there-is-a-valid-parentheses-string-path.js",
           "sha": "99411239860c5452065ac625a49ad6493550eabe",
           "lastSyncedAt": "2026-12-14T07:56:00.925Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3524",
+      "title": "Find X Value of Array I",
+      "slug": "find-x-value-of-array-i",
+      "problemName": "3524-find-x-value-of-array-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-x-value-of-array-i/",
+      "folderPath": "3524-find-x-value-of-array-i/",
+      "readmePath": "3524-find-x-value-of-array-i/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3524-find-x-value-of-array-i.js",
+          "path": "3524-find-x-value-of-array-i/3524-find-x-value-of-array-i.js",
+          "sha": "0ec8d7b6e595edfc61695d1bef4426c578608530",
+          "lastSyncedAt": "2026-12-14T07:58:08.979Z"
         }
       ]
     },
