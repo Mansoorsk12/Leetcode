@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T08:03:45.394Z",
+  "updatedAt": "2026-12-14T08:03:57.367Z",
   "problems": [
     {
       "frontendId": "3",
@@ -24,6 +24,26 @@
           "path": "0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.js",
           "sha": "9db08b3e506747ac37b05b37328b0ac383b8a1a0",
           "lastSyncedAt": "2026-12-14T07:53:28.697Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "13",
+      "title": "Roman to Integer",
+      "slug": "roman-to-integer",
+      "problemName": "0013-roman-to-integer",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/roman-to-integer/",
+      "folderPath": "0013-roman-to-integer/",
+      "readmePath": "0013-roman-to-integer/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0013-roman-to-integer.js",
+          "path": "0013-roman-to-integer/0013-roman-to-integer.js",
+          "sha": "6347bb46f56ac890e69b567be98d78eabb7c10d0",
+          "lastSyncedAt": "2026-12-14T08:03:57.367Z"
         }
       ]
     },
