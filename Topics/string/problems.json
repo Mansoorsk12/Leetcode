@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T07:55:32.027Z",
+  "updatedAt": "2026-12-14T07:55:43.195Z",
   "problems": [
     {
       "frontendId": "3",
@@ -24,6 +24,26 @@
           "path": "0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.js",
           "sha": "9db08b3e506747ac37b05b37328b0ac383b8a1a0",
           "lastSyncedAt": "2026-12-14T07:53:28.697Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "20",
+      "title": "Valid Parentheses",
+      "slug": "valid-parentheses",
+      "problemName": "0020-valid-parentheses",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-parentheses/",
+      "folderPath": "0020-valid-parentheses/",
+      "readmePath": "0020-valid-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0020-valid-parentheses.js",
+          "path": "0020-valid-parentheses/0020-valid-parentheses.js",
+          "sha": "c67f9163416cbfbed65e98ed6447f251134bcd30",
+          "lastSyncedAt": "2026-12-14T07:55:43.195Z"
         }
       ]
     },
