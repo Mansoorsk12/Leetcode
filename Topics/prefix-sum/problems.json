@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-14T07:57:32.981Z",
+  "updatedAt": "2026-12-14T08:00:17.682Z",
   "problems": [
     {
       "frontendId": "209",
@@ -84,6 +84,26 @@
           "path": "1480-running-sum-of-1d-array/1480-running-sum-of-1d-array.java",
           "sha": "da096e5410a71731ae95f56e3defddb34b5c6a59",
           "lastSyncedAt": "2026-12-14T07:50:19.003Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1621",
+      "title": "Number of Sets of K Non-Overlapping Line Segments",
+      "slug": "number-of-sets-of-k-non-overlapping-line-segments",
+      "problemName": "1621-number-of-sets-of-k-non-overlapping-line-segments",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-sets-of-k-non-overlapping-line-segments/",
+      "folderPath": "1621-number-of-sets-of-k-non-overlapping-line-segments/",
+      "readmePath": "1621-number-of-sets-of-k-non-overlapping-line-segments/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1621-number-of-sets-of-k-non-overlapping-line-segments.js",
+          "path": "1621-number-of-sets-of-k-non-overlapping-line-segments/1621-number-of-sets-of-k-non-overlapping-line-segments.js",
+          "sha": "a68a6076bdfa8bd74fa5e734b7ceb6450dc022e2",
+          "lastSyncedAt": "2026-12-14T08:00:17.682Z"
         }
       ]
     },
