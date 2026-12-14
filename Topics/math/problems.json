@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-14T08:08:53.680Z",
+  "updatedAt": "2026-12-14T08:09:04.988Z",
   "problems": [
     {
       "frontendId": "7",
@@ -424,6 +424,26 @@
           "path": "1621-number-of-sets-of-k-non-overlapping-line-segments/1621-number-of-sets-of-k-non-overlapping-line-segments.js",
           "sha": "a68a6076bdfa8bd74fa5e734b7ceb6450dc022e2",
           "lastSyncedAt": "2026-12-14T08:00:17.682Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2235",
+      "title": "Add Two Integers",
+      "slug": "add-two-integers",
+      "problemName": "2235-add-two-integers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/add-two-integers/",
+      "folderPath": "2235-add-two-integers/",
+      "readmePath": "2235-add-two-integers/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2235-add-two-integers.java",
+          "path": "2235-add-two-integers/2235-add-two-integers.java",
+          "sha": "d6feda454099d731bf415e686f7c586b3047c889",
+          "lastSyncedAt": "2026-12-14T08:09:04.988Z"
         }
       ]
     },
