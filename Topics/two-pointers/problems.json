@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-14T08:02:01.982Z",
+  "updatedAt": "2026-12-14T08:02:11.436Z",
   "problems": [
     {
       "frontendId": "11",
@@ -304,6 +304,26 @@
           "path": "0392-is-subsequence/0392-is-subsequence.java",
           "sha": "40fa56a579473f3e276acb391cc0c9a4edabb3c5",
           "lastSyncedAt": "2026-12-14T07:47:03.607Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "977",
+      "title": "Squares of a Sorted Array",
+      "slug": "squares-of-a-sorted-array",
+      "problemName": "0977-squares-of-a-sorted-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/squares-of-a-sorted-array/",
+      "folderPath": "0977-squares-of-a-sorted-array/",
+      "readmePath": "0977-squares-of-a-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0977-squares-of-a-sorted-array.js",
+          "path": "0977-squares-of-a-sorted-array/0977-squares-of-a-sorted-array.js",
+          "sha": "b9a1cebd54cd6b5f8a09584243576d0ae34cf18a",
+          "lastSyncedAt": "2026-12-14T08:02:11.436Z"
         }
       ]
     },
