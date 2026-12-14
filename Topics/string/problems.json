@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T07:57:48.967Z",
+  "updatedAt": "2026-12-14T07:58:18.494Z",
   "problems": [
     {
       "frontendId": "3",
@@ -664,6 +664,26 @@
           "path": "3110-score-of-a-string/3110-score-of-a-string.java",
           "sha": "e61f756b671e807004fdfc068c20a38aa365c16e",
           "lastSyncedAt": "2026-12-14T07:44:49.467Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3498",
+      "title": "Reverse Degree of a String",
+      "slug": "reverse-degree-of-a-string",
+      "problemName": "3498-reverse-degree-of-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-degree-of-a-string/",
+      "folderPath": "3498-reverse-degree-of-a-string/",
+      "readmePath": "3498-reverse-degree-of-a-string/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3498-reverse-degree-of-a-string.js",
+          "path": "3498-reverse-degree-of-a-string/3498-reverse-degree-of-a-string.js",
+          "sha": "8dbbeb3d65af2a8dc12d95b646011193b6a8dbc8",
+          "lastSyncedAt": "2026-12-14T07:58:18.494Z"
         }
       ]
     },
