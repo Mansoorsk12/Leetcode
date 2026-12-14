@@ -1,0 +1,15 @@
+class Solution {
+    public int findMiddleIndex(int[] nums) {
+        int ts=0;
+        for(int i:nums){
+            ts+=i;
+        }
+        int ls=0;
+        for(int i=0;i<nums.length;i++){
+            int rs=ts-ls-nums[i];
+            if(ls==rs) return i;
+            ls+=nums[i];
+        }
+        return -1;
+    }
+}
