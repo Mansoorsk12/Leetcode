@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T07:30:24.104Z",
+  "updatedAt": "2026-12-14T07:30:45.513Z",
   "problems": [
+    {
+      "frontendId": "58",
+      "title": "Length of Last Word",
+      "slug": "length-of-last-word",
+      "problemName": "0058-length-of-last-word",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/length-of-last-word/",
+      "folderPath": "0058-length-of-last-word/",
+      "readmePath": "0058-length-of-last-word/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0058-length-of-last-word.java",
+          "path": "0058-length-of-last-word/0058-length-of-last-word.java",
+          "sha": "f05b1e01647b8321cece97145f3812d0bee80c03",
+          "lastSyncedAt": "2026-12-14T07:30:45.513Z"
+        }
+      ]
+    },
     {
       "frontendId": "1844",
       "title": "Replace All Digits with Characters",
