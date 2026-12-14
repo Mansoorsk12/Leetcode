@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T08:01:12.016Z",
+  "updatedAt": "2026-12-14T08:01:28.018Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1064,6 +1064,26 @@
           "path": "3414-maximum-score-of-non-overlapping-intervals/3414-maximum-score-of-non-overlapping-intervals.js",
           "sha": "095f9492aed2fd0861831135dfc04d1d0c9f68a9",
           "lastSyncedAt": "2026-12-14T08:01:12.016Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3483",
+      "title": "Unique 3-Digit Even Numbers",
+      "slug": "unique-3-digit-even-numbers",
+      "problemName": "3483-unique-3-digit-even-numbers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-3-digit-even-numbers/",
+      "folderPath": "3483-unique-3-digit-even-numbers/",
+      "readmePath": "3483-unique-3-digit-even-numbers/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3483-unique-3-digit-even-numbers.js",
+          "path": "3483-unique-3-digit-even-numbers/3483-unique-3-digit-even-numbers.js",
+          "sha": "9c8888455fe34be9d923d58761051c646ed9225e",
+          "lastSyncedAt": "2026-12-14T08:01:28.018Z"
         }
       ]
     },
