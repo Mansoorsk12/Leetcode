@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T07:41:30.182Z",
+  "updatedAt": "2026-12-14T07:41:47.733Z",
   "problems": [
     {
       "frontendId": "54",
@@ -24,6 +24,26 @@
           "path": "0054-spiral-matrix/0054-spiral-matrix.java",
           "sha": "21024bdcae7821aa5b7f9e6b5094546bca19e06e",
           "lastSyncedAt": "2026-12-14T07:41:14.234Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "136",
+      "title": "Single Number",
+      "slug": "single-number",
+      "problemName": "0136-single-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/single-number/",
+      "folderPath": "0136-single-number/",
+      "readmePath": "0136-single-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0136-single-number.java",
+          "path": "0136-single-number/0136-single-number.java",
+          "sha": "2e2d796bb2748053aadf7b5cc5bce647f3c5e1dd",
+          "lastSyncedAt": "2026-12-14T07:41:47.733Z"
         }
       ]
     },
