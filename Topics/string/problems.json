@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T07:54:47.073Z",
+  "updatedAt": "2026-12-14T07:54:58.051Z",
   "problems": [
     {
       "frontendId": "3",
@@ -164,6 +164,26 @@
           "path": "0392-is-subsequence/0392-is-subsequence.java",
           "sha": "40fa56a579473f3e276acb391cc0c9a4edabb3c5",
           "lastSyncedAt": "2026-12-14T07:47:03.607Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "856",
+      "title": "Score of Parentheses",
+      "slug": "score-of-parentheses",
+      "problemName": "0856-score-of-parentheses",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/score-of-parentheses/",
+      "folderPath": "0856-score-of-parentheses/",
+      "readmePath": "0856-score-of-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0856-score-of-parentheses.js",
+          "path": "0856-score-of-parentheses/0856-score-of-parentheses.js",
+          "sha": "6ad7f150034b5aba15676266ece3043f65611683",
+          "lastSyncedAt": "2026-12-14T07:54:58.051Z"
         }
       ]
     },
