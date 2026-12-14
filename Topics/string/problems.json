@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T07:45:13.336Z",
+  "updatedAt": "2026-12-14T07:46:12.337Z",
   "problems": [
     {
       "frontendId": "58",
@@ -164,6 +164,26 @@
           "path": "2418-sort-the-people/2418-sort-the-people.js",
           "sha": "0b9e2b658437dab50ff96edd0abd3839b2c9f3a4",
           "lastSyncedAt": "2026-12-14T07:44:04.061Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2938",
+      "title": "Separate Black and White Balls",
+      "slug": "separate-black-and-white-balls",
+      "problemName": "2938-separate-black-and-white-balls",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/separate-black-and-white-balls/",
+      "folderPath": "2938-separate-black-and-white-balls/",
+      "readmePath": "2938-separate-black-and-white-balls/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2938-separate-black-and-white-balls.java",
+          "path": "2938-separate-black-and-white-balls/2938-separate-black-and-white-balls.java",
+          "sha": "56a93b2670d75fa8c17777966da42b4eafbc0397",
+          "lastSyncedAt": "2026-12-14T07:46:12.337Z"
         }
       ]
     },
