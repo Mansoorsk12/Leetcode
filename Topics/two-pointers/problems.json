@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-14T07:42:04.452Z",
+  "updatedAt": "2026-12-14T07:42:15.935Z",
   "problems": [
     {
       "frontendId": "11",
@@ -24,6 +24,26 @@
           "path": "0011-container-with-most-water/0011-container-with-most-water.java",
           "sha": "45a5cd7cdea374ced950600ea1fa205309757579",
           "lastSyncedAt": "2026-12-14T07:42:04.452Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "18",
+      "title": "4Sum",
+      "slug": "4sum",
+      "problemName": "0018-4sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/4sum/",
+      "folderPath": "0018-4sum/",
+      "readmePath": "0018-4sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0018-4sum.java",
+          "path": "0018-4sum/0018-4sum.java",
+          "sha": "707ae56b010806cd715c3545cbc52b7cd2835ac4",
+          "lastSyncedAt": "2026-12-14T07:42:15.935Z"
         }
       ]
     },
