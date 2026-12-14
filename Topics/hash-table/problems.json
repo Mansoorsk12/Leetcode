@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-14T07:47:43.334Z",
+  "updatedAt": "2026-12-14T07:52:05.407Z",
   "problems": [
     {
       "frontendId": "1",
@@ -164,6 +164,26 @@
           "path": "2418-sort-the-people/2418-sort-the-people.js",
           "sha": "0b9e2b658437dab50ff96edd0abd3839b2c9f3a4",
           "lastSyncedAt": "2026-12-14T07:44:04.061Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3551",
+      "title": "Minimum Swaps to Sort by Digit Sum",
+      "slug": "minimum-swaps-to-sort-by-digit-sum",
+      "problemName": "3551-minimum-swaps-to-sort-by-digit-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-swaps-to-sort-by-digit-sum/",
+      "folderPath": "3551-minimum-swaps-to-sort-by-digit-sum/",
+      "readmePath": "3551-minimum-swaps-to-sort-by-digit-sum/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3551-minimum-swaps-to-sort-by-digit-sum.js",
+          "path": "3551-minimum-swaps-to-sort-by-digit-sum/3551-minimum-swaps-to-sort-by-digit-sum.js",
+          "sha": "6ebe62bc18e1ffda8555fb4c2522c47a12a33f24",
+          "lastSyncedAt": "2026-12-14T07:52:05.407Z"
         }
       ]
     }
