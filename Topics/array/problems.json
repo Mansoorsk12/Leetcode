@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T08:17:15.963Z",
+  "updatedAt": "2026-12-14T08:17:32.149Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2003,7 +2003,7 @@
           "filename": "3683-earliest-time-to-finish-one-task.java",
           "path": "3683-earliest-time-to-finish-one-task/3683-earliest-time-to-finish-one-task.java",
           "sha": "b108105d210c13fd36dacef853943fd5c5299200",
-          "lastSyncedAt": "2026-12-14T07:41:12.171Z"
+          "lastSyncedAt": "2026-12-14T08:17:32.149Z"
         }
       ]
     },
