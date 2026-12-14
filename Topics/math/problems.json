@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-14T07:43:35.842Z",
+  "updatedAt": "2026-12-14T07:43:48.736Z",
   "problems": [
     {
       "frontendId": "50",
@@ -44,6 +44,26 @@
           "path": "0067-add-binary/0067-add-binary.java",
           "sha": "5314781de3f4451169268fca6f204b8901400f98",
           "lastSyncedAt": "2026-12-14T07:43:35.842Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3360",
+      "title": "Stone Removal Game",
+      "slug": "stone-removal-game",
+      "problemName": "3360-stone-removal-game",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-removal-game/",
+      "folderPath": "3360-stone-removal-game/",
+      "readmePath": "3360-stone-removal-game/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3360-stone-removal-game.java",
+          "path": "3360-stone-removal-game/3360-stone-removal-game.java",
+          "sha": "a33a6d7c45af67f30cb74378063ba60f5baf38c2",
+          "lastSyncedAt": "2026-12-14T07:43:48.736Z"
         }
       ]
     },
