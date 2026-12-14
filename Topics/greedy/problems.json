@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-14T08:00:41.766Z",
+  "updatedAt": "2026-12-14T08:06:21.484Z",
   "problems": [
     {
       "frontendId": "11",
@@ -104,6 +104,26 @@
           "path": "1541-minimum-insertions-to-balance-a-parentheses-string/1541-minimum-insertions-to-balance-a-parentheses-string.js",
           "sha": "8b70022a68614e6b7833d3ff1c330e4c6664a8fb",
           "lastSyncedAt": "2026-12-14T07:54:10.781Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2294",
+      "title": "Partition Array Such That Maximum Difference Is K",
+      "slug": "partition-array-such-that-maximum-difference-is-k",
+      "problemName": "2294-partition-array-such-that-maximum-difference-is-k",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/partition-array-such-that-maximum-difference-is-k/",
+      "folderPath": "2294-partition-array-such-that-maximum-difference-is-k/",
+      "readmePath": "2294-partition-array-such-that-maximum-difference-is-k/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2294-partition-array-such-that-maximum-difference-is-k.java",
+          "path": "2294-partition-array-such-that-maximum-difference-is-k/2294-partition-array-such-that-maximum-difference-is-k.java",
+          "sha": "7ec9f520db71cab706cf0ee4e7b5c28a3692d147",
+          "lastSyncedAt": "2026-12-14T08:06:21.484Z"
         }
       ]
     },
