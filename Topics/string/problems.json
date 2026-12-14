@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T08:12:43.668Z",
+  "updatedAt": "2026-12-14T08:12:54.927Z",
   "problems": [
     {
       "frontendId": "3",
@@ -484,6 +484,26 @@
           "path": "0412-fizz-buzz/0412-fizz-buzz.js",
           "sha": "d8585e3752f6566348c621b3da9a559fbe2bc3ed",
           "lastSyncedAt": "2026-12-14T08:00:31.356Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "516",
+      "title": "Longest Palindromic Subsequence",
+      "slug": "longest-palindromic-subsequence",
+      "problemName": "0516-longest-palindromic-subsequence",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-palindromic-subsequence/",
+      "folderPath": "0516-longest-palindromic-subsequence/",
+      "readmePath": "0516-longest-palindromic-subsequence/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0516-longest-palindromic-subsequence.cpp",
+          "path": "0516-longest-palindromic-subsequence/0516-longest-palindromic-subsequence.cpp",
+          "sha": "891dcaca879bef5c6f30ac25911be02e31974d32",
+          "lastSyncedAt": "2026-12-14T08:12:54.927Z"
         }
       ]
     },
