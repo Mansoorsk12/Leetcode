@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T08:10:41.016Z",
+  "updatedAt": "2026-12-14T08:11:00.105Z",
   "problems": [
     {
       "frontendId": "1",
@@ -384,6 +384,26 @@
           "path": "0045-jump-game-ii/0045-jump-game-ii.java",
           "sha": "ee915aeab999a953e6f2a5f218af9d4ee7401219",
           "lastSyncedAt": "2026-12-14T08:07:24.568Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "46",
+      "title": "Permutations",
+      "slug": "permutations",
+      "problemName": "0046-permutations",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/permutations/",
+      "folderPath": "0046-permutations/",
+      "readmePath": "0046-permutations/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0046-permutations.cpp",
+          "path": "0046-permutations/0046-permutations.cpp",
+          "sha": "3438aecfbd35b93ba6385732e06d68745e5b216b",
+          "lastSyncedAt": "2026-12-14T08:11:00.105Z"
         }
       ]
     },
