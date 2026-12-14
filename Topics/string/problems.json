@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T08:05:56.336Z",
+  "updatedAt": "2026-12-14T08:06:13.171Z",
   "problems": [
     {
       "frontendId": "3",
@@ -884,6 +884,26 @@
           "path": "3498-reverse-degree-of-a-string/3498-reverse-degree-of-a-string.js",
           "sha": "8dbbeb3d65af2a8dc12d95b646011193b6a8dbc8",
           "lastSyncedAt": "2026-12-14T07:58:18.494Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3582",
+      "title": "Generate Tag for Video Caption",
+      "slug": "generate-tag-for-video-caption",
+      "problemName": "3582-generate-tag-for-video-caption",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/generate-tag-for-video-caption/",
+      "folderPath": "3582-generate-tag-for-video-caption/",
+      "readmePath": "3582-generate-tag-for-video-caption/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3582-generate-tag-for-video-caption.java",
+          "path": "3582-generate-tag-for-video-caption/3582-generate-tag-for-video-caption.java",
+          "sha": "cac3e2dbb096a48cfc76b2944ccb9bf79d871c1d",
+          "lastSyncedAt": "2026-12-14T08:06:13.171Z"
         }
       ]
     },
