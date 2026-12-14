@@ -5,8 +5,28 @@
     "name": "Enumeration",
     "tagId": "61066"
   },
-  "updatedAt": "2026-12-14T07:50:56.464Z",
+  "updatedAt": "2026-12-14T07:53:48.444Z",
   "problems": [
+    {
+      "frontendId": "2778",
+      "title": "Sum of Squares of Special Elements ",
+      "slug": "sum-of-squares-of-special-elements",
+      "problemName": "2778-sum-of-squares-of-special-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-squares-of-special-elements/",
+      "folderPath": "2778-sum-of-squares-of-special-elements/",
+      "readmePath": "2778-sum-of-squares-of-special-elements/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2778-sum-of-squares-of-special-elements.js",
+          "path": "2778-sum-of-squares-of-special-elements/2778-sum-of-squares-of-special-elements.js",
+          "sha": "02c7d84095da7eb2548109f6656a0b77e8c53311",
+          "lastSyncedAt": "2026-12-14T07:53:48.444Z"
+        }
+      ]
+    },
     {
       "frontendId": "3411",
       "title": "Maximum Subarray With Equal Products",
