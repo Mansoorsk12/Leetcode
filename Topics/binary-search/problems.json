@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-14T08:09:46.161Z",
+  "updatedAt": "2026-12-14T08:10:41.016Z",
   "problems": [
     {
       "frontendId": "4",
@@ -204,6 +204,26 @@
           "path": "0268-missing-number/0268-missing-number.js",
           "sha": "7c06b8d06b1edd98458ea63c09beed856f1187ab",
           "lastSyncedAt": "2026-12-14T07:44:15.208Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "287",
+      "title": "Find the Duplicate Number",
+      "slug": "find-the-duplicate-number",
+      "problemName": "0287-find-the-duplicate-number",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-duplicate-number/",
+      "folderPath": "0287-find-the-duplicate-number/",
+      "readmePath": "0287-find-the-duplicate-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0287-find-the-duplicate-number.cpp",
+          "path": "0287-find-the-duplicate-number/0287-find-the-duplicate-number.cpp",
+          "sha": "745ed087333ade2edddae0be5303691cc814a081",
+          "lastSyncedAt": "2026-12-14T08:10:41.016Z"
         }
       ]
     },
