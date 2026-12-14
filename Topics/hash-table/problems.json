@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-14T07:53:37.660Z",
+  "updatedAt": "2026-12-14T07:56:40.054Z",
   "problems": [
     {
       "frontendId": "1",
@@ -164,6 +164,26 @@
           "path": "0904-fruit-into-baskets/0904-fruit-into-baskets.js",
           "sha": "9b3d3c00b09882bd45286d5c4d1b5447c950acf9",
           "lastSyncedAt": "2026-12-14T07:52:51.074Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1796",
+      "title": "Second Largest Digit in a String",
+      "slug": "second-largest-digit-in-a-string",
+      "problemName": "1796-second-largest-digit-in-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/second-largest-digit-in-a-string/",
+      "folderPath": "1796-second-largest-digit-in-a-string/",
+      "readmePath": "1796-second-largest-digit-in-a-string/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1796-second-largest-digit-in-a-string.js",
+          "path": "1796-second-largest-digit-in-a-string/1796-second-largest-digit-in-a-string.js",
+          "sha": "4687ff8cdb9fa104c0c74c510caddc6a3c1e09dd",
+          "lastSyncedAt": "2026-12-14T07:56:40.054Z"
         }
       ]
     },
