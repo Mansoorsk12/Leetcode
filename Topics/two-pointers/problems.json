@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-14T07:42:25.489Z",
+  "updatedAt": "2026-12-14T07:42:34.717Z",
   "problems": [
     {
       "frontendId": "11",
@@ -64,6 +64,26 @@
           "path": "0018-4sum/0018-4sum.java",
           "sha": "707ae56b010806cd715c3545cbc52b7cd2835ac4",
           "lastSyncedAt": "2026-12-14T07:42:15.935Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "75",
+      "title": "Sort Colors",
+      "slug": "sort-colors",
+      "problemName": "0075-sort-colors",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-colors/",
+      "folderPath": "0075-sort-colors/",
+      "readmePath": "0075-sort-colors/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0075-sort-colors.java",
+          "path": "0075-sort-colors/0075-sort-colors.java",
+          "sha": "5f89854b4ad2b290e7f7485d65e151884d4fc4f2",
+          "lastSyncedAt": "2026-12-14T07:42:34.717Z"
         }
       ]
     },
