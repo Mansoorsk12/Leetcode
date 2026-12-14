@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-14T07:51:30.106Z",
+  "updatedAt": "2026-12-14T08:01:40.402Z",
   "problems": [
     {
       "frontendId": "1569",
@@ -24,6 +24,26 @@
           "path": "1569-number-of-ways-to-reorder-array-to-get-same-bst/1569-number-of-ways-to-reorder-array-to-get-same-bst.js",
           "sha": "c49f01fe4a3d9347e657cba3f06d452bcc6c0265",
           "lastSyncedAt": "2026-12-14T07:51:30.106Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2265",
+      "title": "Count Nodes Equal to Average of Subtree",
+      "slug": "count-nodes-equal-to-average-of-subtree",
+      "problemName": "2265-count-nodes-equal-to-average-of-subtree",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-nodes-equal-to-average-of-subtree/",
+      "folderPath": "2265-count-nodes-equal-to-average-of-subtree/",
+      "readmePath": "2265-count-nodes-equal-to-average-of-subtree/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2265-count-nodes-equal-to-average-of-subtree.js",
+          "path": "2265-count-nodes-equal-to-average-of-subtree/2265-count-nodes-equal-to-average-of-subtree.js",
+          "sha": "5aaea09d7aae49a109dae216c652a12f935a1228",
+          "lastSyncedAt": "2026-12-14T08:01:40.402Z"
         }
       ]
     },
