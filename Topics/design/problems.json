@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "design",
+    "name": "Design",
+    "tagId": "25"
+  },
+  "updatedAt": "2026-12-14T07:56:22.283Z",
+  "problems": [
+    {
+      "frontendId": "155",
+      "title": "Min Stack",
+      "slug": "min-stack",
+      "problemName": "0155-min-stack",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/min-stack/",
+      "folderPath": "0155-min-stack/",
+      "readmePath": "0155-min-stack/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0155-min-stack.js",
+          "path": "0155-min-stack/0155-min-stack.js",
+          "sha": "7d800a96fb52e53c6958d131784d0a7468d48d24",
+          "lastSyncedAt": "2026-12-14T07:56:22.283Z"
+        }
+      ]
+    }
+  ]
+}
