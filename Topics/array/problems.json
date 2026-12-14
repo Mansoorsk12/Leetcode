@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T07:46:02.893Z",
+  "updatedAt": "2026-12-14T07:46:45.711Z",
   "problems": [
     {
       "frontendId": "11",
@@ -224,6 +224,26 @@
           "path": "0136-single-number/0136-single-number.java",
           "sha": "2e2d796bb2748053aadf7b5cc5bce647f3c5e1dd",
           "lastSyncedAt": "2026-12-14T07:41:47.733Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "167",
+      "title": "Two Sum II - Input Array Is Sorted",
+      "slug": "two-sum-ii-input-array-is-sorted",
+      "problemName": "0167-two-sum-ii-input-array-is-sorted",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
+      "folderPath": "0167-two-sum-ii-input-array-is-sorted/",
+      "readmePath": "0167-two-sum-ii-input-array-is-sorted/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0167-two-sum-ii-input-array-is-sorted.java",
+          "path": "0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.java",
+          "sha": "e3c434c98e40ad77546e20dbb8a2d9e1298803a7",
+          "lastSyncedAt": "2026-12-14T07:46:45.711Z"
         }
       ]
     },
