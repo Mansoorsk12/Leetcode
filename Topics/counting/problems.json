@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-14T08:04:50.478Z",
+  "updatedAt": "2026-12-14T08:05:56.336Z",
   "problems": [
     {
       "frontendId": "169",
@@ -84,6 +84,26 @@
           "path": "1189-maximum-number-of-balloons/1189-maximum-number-of-balloons.java",
           "sha": "cd1634db320a2b3bbdf7dd2b05077261fe878787",
           "lastSyncedAt": "2026-12-14T08:04:50.478Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2014",
+      "title": "Longest Subsequence Repeated k Times",
+      "slug": "longest-subsequence-repeated-k-times",
+      "problemName": "2014-longest-subsequence-repeated-k-times",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-subsequence-repeated-k-times/",
+      "folderPath": "2014-longest-subsequence-repeated-k-times/",
+      "readmePath": "2014-longest-subsequence-repeated-k-times/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2014-longest-subsequence-repeated-k-times.java",
+          "path": "2014-longest-subsequence-repeated-k-times/2014-longest-subsequence-repeated-k-times.java",
+          "sha": "42bf419e9da84fa9904615df77c37484e3a5a8df",
+          "lastSyncedAt": "2026-12-14T08:05:56.336Z"
         }
       ]
     }
