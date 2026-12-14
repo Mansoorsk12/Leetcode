@@ -5,8 +5,28 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-14T08:02:52.017Z",
+  "updatedAt": "2026-12-14T08:09:55.919Z",
   "problems": [
+    {
+      "frontendId": "100",
+      "title": "Same Tree",
+      "slug": "same-tree",
+      "problemName": "0100-same-tree",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/same-tree/",
+      "folderPath": "0100-same-tree/",
+      "readmePath": "0100-same-tree/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0100-same-tree.cpp",
+          "path": "0100-same-tree/0100-same-tree.cpp",
+          "sha": "9876071b7b64f13651b82f1cbfc8b5dbf0f8990f",
+          "lastSyncedAt": "2026-12-14T08:09:55.919Z"
+        }
+      ]
+    },
     {
       "frontendId": "101",
       "title": "Symmetric Tree",
