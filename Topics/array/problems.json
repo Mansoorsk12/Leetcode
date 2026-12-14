@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T07:38:06.692Z",
+  "updatedAt": "2026-12-14T07:38:31.187Z",
   "problems": [
     {
       "frontendId": "2295",
@@ -24,6 +24,26 @@
           "path": "2295-replace-elements-in-an-array/2295-replace-elements-in-an-array.java",
           "sha": "31bba1fa18350c48429d3d7dca5073adcd422eae",
           "lastSyncedAt": "2026-12-14T07:38:06.692Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3683",
+      "title": "Earliest Time to Finish One Task",
+      "slug": "earliest-time-to-finish-one-task",
+      "problemName": "3683-earliest-time-to-finish-one-task",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/earliest-time-to-finish-one-task/",
+      "folderPath": "3683-earliest-time-to-finish-one-task/",
+      "readmePath": "3683-earliest-time-to-finish-one-task/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3683-earliest-time-to-finish-one-task.java",
+          "path": "3683-earliest-time-to-finish-one-task/3683-earliest-time-to-finish-one-task.java",
+          "sha": "b108105d210c13fd36dacef853943fd5c5299200",
+          "lastSyncedAt": "2026-12-14T07:38:31.187Z"
         }
       ]
     }
