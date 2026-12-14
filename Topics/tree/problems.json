@@ -5,8 +5,28 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-14T07:48:16.645Z",
+  "updatedAt": "2026-12-14T07:51:30.106Z",
   "problems": [
+    {
+      "frontendId": "1569",
+      "title": "Number of Ways to Reorder Array to Get Same BST",
+      "slug": "number-of-ways-to-reorder-array-to-get-same-bst",
+      "problemName": "1569-number-of-ways-to-reorder-array-to-get-same-bst",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-ways-to-reorder-array-to-get-same-bst/",
+      "folderPath": "1569-number-of-ways-to-reorder-array-to-get-same-bst/",
+      "readmePath": "1569-number-of-ways-to-reorder-array-to-get-same-bst/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1569-number-of-ways-to-reorder-array-to-get-same-bst.js",
+          "path": "1569-number-of-ways-to-reorder-array-to-get-same-bst/1569-number-of-ways-to-reorder-array-to-get-same-bst.js",
+          "sha": "c49f01fe4a3d9347e657cba3f06d452bcc6c0265",
+          "lastSyncedAt": "2026-12-14T07:51:30.106Z"
+        }
+      ]
+    },
     {
       "frontendId": "3841",
       "title": "Palindromic Path Queries in a Tree",
