@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T08:12:06.984Z",
+  "updatedAt": "2026-12-14T08:12:20.064Z",
   "problems": [
     {
       "frontendId": "1",
@@ -364,6 +364,26 @@
           "path": "0041-first-missing-positive/0041-first-missing-positive.java",
           "sha": "b7cc916ff1ada31eb71a4be0f21faf077293fe35",
           "lastSyncedAt": "2026-12-14T08:07:35.089Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "42",
+      "title": "Trapping Rain Water",
+      "slug": "trapping-rain-water",
+      "problemName": "0042-trapping-rain-water",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/trapping-rain-water/",
+      "folderPath": "0042-trapping-rain-water/",
+      "readmePath": "0042-trapping-rain-water/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0042-trapping-rain-water.c",
+          "path": "0042-trapping-rain-water/0042-trapping-rain-water.c",
+          "sha": "07d2b20776bb60420bc64186f069ae08eb1f2d24",
+          "lastSyncedAt": "2026-12-14T08:12:20.064Z"
         }
       ]
     },
