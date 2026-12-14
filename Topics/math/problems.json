@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-14T08:05:48.341Z",
+  "updatedAt": "2026-12-14T08:06:33.302Z",
   "problems": [
     {
       "frontendId": "7",
@@ -424,6 +424,26 @@
           "path": "2409-count-days-spent-together/2409-count-days-spent-together.js",
           "sha": "a64924f3dd7cb3c8f9f1ac61a14391f4f9f05faa",
           "lastSyncedAt": "2026-12-14T07:49:42.502Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2566",
+      "title": "Maximum Difference by Remapping a Digit",
+      "slug": "maximum-difference-by-remapping-a-digit",
+      "problemName": "2566-maximum-difference-by-remapping-a-digit",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-difference-by-remapping-a-digit/",
+      "folderPath": "2566-maximum-difference-by-remapping-a-digit/",
+      "readmePath": "2566-maximum-difference-by-remapping-a-digit/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2566-maximum-difference-by-remapping-a-digit.java",
+          "path": "2566-maximum-difference-by-remapping-a-digit/2566-maximum-difference-by-remapping-a-digit.java",
+          "sha": "391709ec61ade390dbdff9ebfb10e5fc189ef0bb",
+          "lastSyncedAt": "2026-12-14T08:06:33.302Z"
         }
       ]
     },
