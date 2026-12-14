@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T07:56:47.292Z",
+  "updatedAt": "2026-12-14T07:56:56.944Z",
   "problems": [
     {
       "frontendId": "3",
@@ -304,6 +304,26 @@
           "path": "1021-remove-outermost-parentheses/1021-remove-outermost-parentheses.js",
           "sha": "ac0bbc4f6a7dea4d74adfa2eb685d02060fe6094",
           "lastSyncedAt": "2026-12-14T07:54:25.607Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1096",
+      "title": "Brace Expansion II",
+      "slug": "brace-expansion-ii",
+      "problemName": "1096-brace-expansion-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/brace-expansion-ii/",
+      "folderPath": "1096-brace-expansion-ii/",
+      "readmePath": "1096-brace-expansion-ii/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1096-brace-expansion-ii.js",
+          "path": "1096-brace-expansion-ii/1096-brace-expansion-ii.js",
+          "sha": "4084de3f4d38636a50c8dfcc029d215c420cd5ad",
+          "lastSyncedAt": "2026-12-14T07:56:56.944Z"
         }
       ]
     },
