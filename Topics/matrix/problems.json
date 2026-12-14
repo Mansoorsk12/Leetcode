@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-14T07:41:56.046Z",
+  "updatedAt": "2026-12-14T07:47:51.194Z",
   "problems": [
     {
       "frontendId": "54",
@@ -44,6 +44,26 @@
           "path": "0074-search-a-2d-matrix/0074-search-a-2d-matrix.java",
           "sha": "f4285275556fb0bd2494b2767951d7866d06d50b",
           "lastSyncedAt": "2026-12-14T07:41:56.046Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3665",
+      "title": "Twisted Mirror Path Count",
+      "slug": "twisted-mirror-path-count",
+      "problemName": "3665-twisted-mirror-path-count",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/twisted-mirror-path-count/",
+      "folderPath": "3665-twisted-mirror-path-count/",
+      "readmePath": "3665-twisted-mirror-path-count/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3665-twisted-mirror-path-count.java",
+          "path": "3665-twisted-mirror-path-count/3665-twisted-mirror-path-count.java",
+          "sha": "af68bac6ec01c6b31d417751631e9963d940ddd8",
+          "lastSyncedAt": "2026-12-14T07:47:51.194Z"
         }
       ]
     }
