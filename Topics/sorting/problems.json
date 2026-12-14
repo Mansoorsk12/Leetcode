@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-14T07:53:18.070Z",
+  "updatedAt": "2026-12-14T07:53:56.716Z",
   "problems": [
     {
       "frontendId": "15",
@@ -184,6 +184,26 @@
           "path": "2089-find-target-indices-after-sorting-array/2089-find-target-indices-after-sorting-array.js",
           "sha": "175970d01b4ad8a00873857d1039c36a885d2033",
           "lastSyncedAt": "2026-12-14T07:51:08.622Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2333",
+      "title": "Minimum Sum of Squared Difference",
+      "slug": "minimum-sum-of-squared-difference",
+      "problemName": "2333-minimum-sum-of-squared-difference",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-sum-of-squared-difference/",
+      "folderPath": "2333-minimum-sum-of-squared-difference/",
+      "readmePath": "2333-minimum-sum-of-squared-difference/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2333-minimum-sum-of-squared-difference.js",
+          "path": "2333-minimum-sum-of-squared-difference/2333-minimum-sum-of-squared-difference.js",
+          "sha": "2f6b7b4e06ccb2a952bd2a18968c9ff80bd3d152",
+          "lastSyncedAt": "2026-12-14T07:53:56.716Z"
         }
       ]
     },
