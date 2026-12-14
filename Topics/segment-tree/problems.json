@@ -5,8 +5,28 @@
     "name": "Segment Tree",
     "tagId": "29"
   },
-  "updatedAt": "2026-12-14T07:52:15.890Z",
+  "updatedAt": "2026-12-14T07:52:28.577Z",
   "problems": [
+    {
+      "frontendId": "2913",
+      "title": "Subarrays Distinct Element Sum of Squares I",
+      "slug": "subarrays-distinct-element-sum-of-squares-i",
+      "problemName": "2913-subarrays-distinct-element-sum-of-squares-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-i/",
+      "folderPath": "2913-subarrays-distinct-element-sum-of-squares-i/",
+      "readmePath": "2913-subarrays-distinct-element-sum-of-squares-i/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2913-subarrays-distinct-element-sum-of-squares-i.js",
+          "path": "2913-subarrays-distinct-element-sum-of-squares-i/2913-subarrays-distinct-element-sum-of-squares-i.js",
+          "sha": "1d2bc82b259c453ef0df7ac36a42df9cc52d6142",
+          "lastSyncedAt": "2026-12-14T07:52:28.577Z"
+        }
+      ]
+    },
     {
       "frontendId": "2916",
       "title": "Subarrays Distinct Element Sum of Squares II",
