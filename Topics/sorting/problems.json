@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-14T07:50:56.464Z",
+  "updatedAt": "2026-12-14T07:51:08.622Z",
   "problems": [
     {
       "frontendId": "15",
@@ -164,6 +164,26 @@
           "path": "0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.java",
           "sha": "28ff73671bc43749e753bb7d2ab51b8c43398591",
           "lastSyncedAt": "2026-12-14T07:41:19.914Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2089",
+      "title": "Find Target Indices After Sorting Array",
+      "slug": "find-target-indices-after-sorting-array",
+      "problemName": "2089-find-target-indices-after-sorting-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-target-indices-after-sorting-array/",
+      "folderPath": "2089-find-target-indices-after-sorting-array/",
+      "readmePath": "2089-find-target-indices-after-sorting-array/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2089-find-target-indices-after-sorting-array.js",
+          "path": "2089-find-target-indices-after-sorting-array/2089-find-target-indices-after-sorting-array.js",
+          "sha": "175970d01b4ad8a00873857d1039c36a885d2033",
+          "lastSyncedAt": "2026-12-14T07:51:08.622Z"
         }
       ]
     },
