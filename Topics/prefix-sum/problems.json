@@ -5,8 +5,28 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-14T07:49:58.805Z",
+  "updatedAt": "2026-12-14T07:50:05.615Z",
   "problems": [
+    {
+      "frontendId": "724",
+      "title": "Find Pivot Index",
+      "slug": "find-pivot-index",
+      "problemName": "0724-find-pivot-index",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-pivot-index/",
+      "folderPath": "0724-find-pivot-index/",
+      "readmePath": "0724-find-pivot-index/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0724-find-pivot-index.java",
+          "path": "0724-find-pivot-index/0724-find-pivot-index.java",
+          "sha": "52a58c29c6402a246d29530ecbee47689766201f",
+          "lastSyncedAt": "2026-12-14T07:50:05.615Z"
+        }
+      ]
+    },
     {
       "frontendId": "1991",
       "title": "Find the Middle Index in Array",
