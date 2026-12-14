@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-14T08:11:53.064Z",
+  "updatedAt": "2026-12-14T08:12:06.984Z",
   "problems": [
     {
       "frontendId": "20",
@@ -84,6 +84,26 @@
           "path": "0155-min-stack/0155-min-stack.js",
           "sha": "7d800a96fb52e53c6958d131784d0a7468d48d24",
           "lastSyncedAt": "2026-12-14T07:56:22.283Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "496",
+      "title": "Next Greater Element I",
+      "slug": "next-greater-element-i",
+      "problemName": "0496-next-greater-element-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/next-greater-element-i/",
+      "folderPath": "0496-next-greater-element-i/",
+      "readmePath": "0496-next-greater-element-i/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0496-next-greater-element-i.cpp",
+          "path": "0496-next-greater-element-i/0496-next-greater-element-i.cpp",
+          "sha": "d3dd4d2ba3da19acc6f60d455276ccb37b0d6bcf",
+          "lastSyncedAt": "2026-12-14T08:12:06.984Z"
         }
       ]
     },
