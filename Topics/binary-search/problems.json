@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-14T07:51:08.622Z",
+  "updatedAt": "2026-12-14T07:51:18.447Z",
   "problems": [
     {
       "frontendId": "35",
@@ -84,6 +84,26 @@
           "path": "0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.java",
           "sha": "e3c434c98e40ad77546e20dbb8a2d9e1298803a7",
           "lastSyncedAt": "2026-12-14T07:46:45.711Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "209",
+      "title": "Minimum Size Subarray Sum",
+      "slug": "minimum-size-subarray-sum",
+      "problemName": "0209-minimum-size-subarray-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-size-subarray-sum/",
+      "folderPath": "0209-minimum-size-subarray-sum/",
+      "readmePath": "0209-minimum-size-subarray-sum/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0209-minimum-size-subarray-sum.js",
+          "path": "0209-minimum-size-subarray-sum/0209-minimum-size-subarray-sum.js",
+          "sha": "82858dd3040493e5359d360a1af12ffa06294e2a",
+          "lastSyncedAt": "2026-12-14T07:51:18.447Z"
         }
       ]
     },
