@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T07:57:59.235Z",
+  "updatedAt": "2026-12-14T07:58:08.979Z",
   "problems": [
     {
       "frontendId": "1",
@@ -944,6 +944,26 @@
           "path": "3411-maximum-subarray-with-equal-products/3411-maximum-subarray-with-equal-products.java",
           "sha": "388c4d328bf298c2b5dd47d0ab2d0544cb7e2164",
           "lastSyncedAt": "2026-12-14T07:41:30.182Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3524",
+      "title": "Find X Value of Array I",
+      "slug": "find-x-value-of-array-i",
+      "problemName": "3524-find-x-value-of-array-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-x-value-of-array-i/",
+      "folderPath": "3524-find-x-value-of-array-i/",
+      "readmePath": "3524-find-x-value-of-array-i/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3524-find-x-value-of-array-i.js",
+          "path": "3524-find-x-value-of-array-i/3524-find-x-value-of-array-i.js",
+          "sha": "0ec8d7b6e595edfc61695d1bef4426c578608530",
+          "lastSyncedAt": "2026-12-14T07:58:08.979Z"
         }
       ]
     },
