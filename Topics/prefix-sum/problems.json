@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-14T07:51:18.447Z",
+  "updatedAt": "2026-12-14T07:52:38.832Z",
   "problems": [
     {
       "frontendId": "209",
@@ -24,6 +24,26 @@
           "path": "0209-minimum-size-subarray-sum/0209-minimum-size-subarray-sum.js",
           "sha": "82858dd3040493e5359d360a1af12ffa06294e2a",
           "lastSyncedAt": "2026-12-14T07:51:18.447Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "713",
+      "title": "Subarray Product Less Than K",
+      "slug": "subarray-product-less-than-k",
+      "problemName": "0713-subarray-product-less-than-k",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subarray-product-less-than-k/",
+      "folderPath": "0713-subarray-product-less-than-k/",
+      "readmePath": "0713-subarray-product-less-than-k/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0713-subarray-product-less-than-k.js",
+          "path": "0713-subarray-product-less-than-k/0713-subarray-product-less-than-k.js",
+          "sha": "7316a7c3b3eb5d1f1026f380de9147c77383ba37",
+          "lastSyncedAt": "2026-12-14T07:52:38.832Z"
         }
       ]
     },
