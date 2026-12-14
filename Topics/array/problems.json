@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T08:03:28.536Z",
+  "updatedAt": "2026-12-14T08:03:37.038Z",
   "problems": [
     {
       "frontendId": "1",
@@ -184,6 +184,26 @@
           "path": "0054-spiral-matrix/0054-spiral-matrix.java",
           "sha": "21024bdcae7821aa5b7f9e6b5094546bca19e06e",
           "lastSyncedAt": "2026-12-14T07:41:14.234Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "66",
+      "title": "Plus One",
+      "slug": "plus-one",
+      "problemName": "0066-plus-one",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/plus-one/",
+      "folderPath": "0066-plus-one/",
+      "readmePath": "0066-plus-one/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0066-plus-one.js",
+          "path": "0066-plus-one/0066-plus-one.js",
+          "sha": "532a5a4aef956b751d9b54cc9144fe7a06f7b532",
+          "lastSyncedAt": "2026-12-14T08:03:37.038Z"
         }
       ]
     },
