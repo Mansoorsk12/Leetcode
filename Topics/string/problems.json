@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T07:53:01.049Z",
+  "updatedAt": "2026-12-14T07:53:28.697Z",
   "problems": [
+    {
+      "frontendId": "3",
+      "title": "Longest Substring Without Repeating Characters",
+      "slug": "longest-substring-without-repeating-characters",
+      "problemName": "0003-longest-substring-without-repeating-characters",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+      "folderPath": "0003-longest-substring-without-repeating-characters/",
+      "readmePath": "0003-longest-substring-without-repeating-characters/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0003-longest-substring-without-repeating-characters.js",
+          "path": "0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.js",
+          "sha": "9db08b3e506747ac37b05b37328b0ac383b8a1a0",
+          "lastSyncedAt": "2026-12-14T07:53:28.697Z"
+        }
+      ]
+    },
     {
       "frontendId": "28",
       "title": "Find the Index of the First Occurrence in a String",
