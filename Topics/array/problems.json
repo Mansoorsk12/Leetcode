@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T08:07:03.493Z",
+  "updatedAt": "2026-12-14T08:07:13.916Z",
   "problems": [
     {
       "frontendId": "1",
@@ -184,6 +184,26 @@
           "path": "0035-search-insert-position/0035-search-insert-position.java",
           "sha": "7b3834f03a94a78607a8ec160205d67309a1c237",
           "lastSyncedAt": "2026-12-14T07:45:06.007Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "47",
+      "title": "Permutations II",
+      "slug": "permutations-ii",
+      "problemName": "0047-permutations-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/permutations-ii/",
+      "folderPath": "0047-permutations-ii/",
+      "readmePath": "0047-permutations-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0047-permutations-ii.cpp",
+          "path": "0047-permutations-ii/0047-permutations-ii.cpp",
+          "sha": "7e631933238732ea49e1625b53b3838cdc02f3dd",
+          "lastSyncedAt": "2026-12-14T08:07:13.916Z"
         }
       ]
     },
