@@ -5,8 +5,28 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-14T07:56:56.944Z",
+  "updatedAt": "2026-12-14T08:02:52.017Z",
   "problems": [
+    {
+      "frontendId": "101",
+      "title": "Symmetric Tree",
+      "slug": "symmetric-tree",
+      "problemName": "0101-symmetric-tree",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/symmetric-tree/",
+      "folderPath": "0101-symmetric-tree/",
+      "readmePath": "0101-symmetric-tree/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0101-symmetric-tree.js",
+          "path": "0101-symmetric-tree/0101-symmetric-tree.js",
+          "sha": "78f1483fe33d8c228468da20846f695b001e4797",
+          "lastSyncedAt": "2026-12-14T08:02:52.017Z"
+        }
+      ]
+    },
     {
       "frontendId": "301",
       "title": "Remove Invalid Parentheses",
