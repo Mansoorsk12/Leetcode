@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T08:03:04.058Z",
+  "updatedAt": "2026-12-14T08:03:12.557Z",
   "problems": [
     {
       "frontendId": "1",
@@ -484,6 +484,26 @@
           "path": "0350-intersection-of-two-arrays-ii/0350-intersection-of-two-arrays-ii.js",
           "sha": "dd78de1a3f7cea87ab4686735d2194bd0457aec8",
           "lastSyncedAt": "2026-12-14T08:02:27.029Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "704",
+      "title": "Binary Search",
+      "slug": "binary-search",
+      "problemName": "0704-binary-search",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-search/",
+      "folderPath": "0704-binary-search/",
+      "readmePath": "0704-binary-search/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0704-binary-search.js",
+          "path": "0704-binary-search/0704-binary-search.js",
+          "sha": "4fe79722f4379d69abb5ab00039d7a65ddf055fd",
+          "lastSyncedAt": "2026-12-14T08:03:12.557Z"
         }
       ]
     },
