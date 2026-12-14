@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T07:40:55.492Z",
+  "updatedAt": "2026-12-14T07:41:05.804Z",
   "problems": [
     {
       "frontendId": "58",
@@ -63,7 +63,7 @@
           "filename": "2000-reverse-prefix-of-word.java",
           "path": "2000-reverse-prefix-of-word/2000-reverse-prefix-of-word.java",
           "sha": "a643e0ee0d68e03bf4dba5fb8fdc3b565db29880",
-          "lastSyncedAt": "2026-12-14T07:38:17.346Z"
+          "lastSyncedAt": "2026-12-14T07:41:05.804Z"
         }
       ]
     },
