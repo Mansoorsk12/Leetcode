@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-14T07:56:00.925Z",
+  "updatedAt": "2026-12-14T08:01:02.805Z",
   "problems": [
     {
       "frontendId": "54",
@@ -44,6 +44,26 @@
           "path": "0074-search-a-2d-matrix/0074-search-a-2d-matrix.java",
           "sha": "f4285275556fb0bd2494b2767951d7866d06d50b",
           "lastSyncedAt": "2026-12-14T07:41:56.046Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "835",
+      "title": "Image Overlap",
+      "slug": "image-overlap",
+      "problemName": "0835-image-overlap",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/image-overlap/",
+      "folderPath": "0835-image-overlap/",
+      "readmePath": "0835-image-overlap/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0835-image-overlap.js",
+          "path": "0835-image-overlap/0835-image-overlap.js",
+          "sha": "4359339642015e3762734f89942dc13aadaeb597",
+          "lastSyncedAt": "2026-12-14T08:01:02.805Z"
         }
       ]
     },
