@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-14T07:52:28.577Z",
+  "updatedAt": "2026-12-14T07:52:51.074Z",
   "problems": [
     {
       "frontendId": "1",
@@ -124,6 +124,26 @@
           "path": "0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.java",
           "sha": "28ff73671bc43749e753bb7d2ab51b8c43398591",
           "lastSyncedAt": "2026-12-14T07:41:19.914Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "904",
+      "title": "Fruit Into Baskets",
+      "slug": "fruit-into-baskets",
+      "problemName": "0904-fruit-into-baskets",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/fruit-into-baskets/",
+      "folderPath": "0904-fruit-into-baskets/",
+      "readmePath": "0904-fruit-into-baskets/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0904-fruit-into-baskets.js",
+          "path": "0904-fruit-into-baskets/0904-fruit-into-baskets.js",
+          "sha": "9b3d3c00b09882bd45286d5c4d1b5447c950acf9",
+          "lastSyncedAt": "2026-12-14T07:52:51.074Z"
         }
       ]
     },
