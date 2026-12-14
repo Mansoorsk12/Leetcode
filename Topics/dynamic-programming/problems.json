@@ -5,8 +5,28 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-14T08:07:24.568Z",
+  "updatedAt": "2026-12-14T08:09:10.426Z",
   "problems": [
+    {
+      "frontendId": "10",
+      "title": "Regular Expression Matching",
+      "slug": "regular-expression-matching",
+      "problemName": "0010-regular-expression-matching",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/regular-expression-matching/",
+      "folderPath": "0010-regular-expression-matching/",
+      "readmePath": "0010-regular-expression-matching/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0010-regular-expression-matching.java",
+          "path": "0010-regular-expression-matching/0010-regular-expression-matching.java",
+          "sha": "5b1cded5bfce43218352f2cb727d599672ecbff2",
+          "lastSyncedAt": "2026-12-14T08:09:10.426Z"
+        }
+      ]
+    },
     {
       "frontendId": "22",
       "title": "Generate Parentheses",
