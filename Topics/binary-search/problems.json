@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-14T07:38:50.282Z",
+  "updatedAt": "2026-12-14T07:41:19.914Z",
   "problems": [
     {
       "frontendId": "349",
@@ -23,7 +23,7 @@
           "filename": "0349-intersection-of-two-arrays.java",
           "path": "0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.java",
           "sha": "28ff73671bc43749e753bb7d2ab51b8c43398591",
-          "lastSyncedAt": "2026-12-14T07:38:50.282Z"
+          "lastSyncedAt": "2026-12-14T07:41:19.914Z"
         }
       ]
     }
