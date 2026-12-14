@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-14T07:50:34.009Z",
+  "updatedAt": "2026-12-14T07:50:56.464Z",
   "problems": [
     {
       "frontendId": "50",
@@ -164,6 +164,26 @@
           "path": "3411-maximum-subarray-with-equal-products/3411-maximum-subarray-with-equal-products.java",
           "sha": "388c4d328bf298c2b5dd47d0ab2d0544cb7e2164",
           "lastSyncedAt": "2026-12-14T07:41:30.182Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3886",
+      "title": "Sum of Sortable Integers",
+      "slug": "sum-of-sortable-integers",
+      "problemName": "3886-sum-of-sortable-integers",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-sortable-integers/",
+      "folderPath": "3886-sum-of-sortable-integers/",
+      "readmePath": "3886-sum-of-sortable-integers/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3886-sum-of-sortable-integers.js",
+          "path": "3886-sum-of-sortable-integers/3886-sum-of-sortable-integers.js",
+          "sha": "d7ba4c6ee9e90f21bd94cf54db728eb48a9beea1",
+          "lastSyncedAt": "2026-12-14T07:50:56.464Z"
         }
       ]
     }
