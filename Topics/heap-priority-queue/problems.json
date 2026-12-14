@@ -5,8 +5,28 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-12-14T07:48:00.565Z",
+  "updatedAt": "2026-12-14T07:53:56.716Z",
   "problems": [
+    {
+      "frontendId": "2333",
+      "title": "Minimum Sum of Squared Difference",
+      "slug": "minimum-sum-of-squared-difference",
+      "problemName": "2333-minimum-sum-of-squared-difference",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-sum-of-squared-difference/",
+      "folderPath": "2333-minimum-sum-of-squared-difference/",
+      "readmePath": "2333-minimum-sum-of-squared-difference/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2333-minimum-sum-of-squared-difference.js",
+          "path": "2333-minimum-sum-of-squared-difference/2333-minimum-sum-of-squared-difference.js",
+          "sha": "2f6b7b4e06ccb2a952bd2a18968c9ff80bd3d152",
+          "lastSyncedAt": "2026-12-14T07:53:56.716Z"
+        }
+      ]
+    },
     {
       "frontendId": "3970",
       "title": "Shortest Path With At Most K Consecutive Identical Characters",
