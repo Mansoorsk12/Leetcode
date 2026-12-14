@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T07:48:16.645Z",
+  "updatedAt": "2026-12-14T07:49:42.502Z",
   "problems": [
     {
       "frontendId": "28",
@@ -184,6 +184,26 @@
           "path": "2243-calculate-digit-sum-of-a-string/2243-calculate-digit-sum-of-a-string.java",
           "sha": "9b7e0e63a54d8665ec5b9b368b94fdce59bd5c4c",
           "lastSyncedAt": "2026-12-14T07:45:13.336Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2409",
+      "title": "Count Days Spent Together",
+      "slug": "count-days-spent-together",
+      "problemName": "2409-count-days-spent-together",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-days-spent-together/",
+      "folderPath": "2409-count-days-spent-together/",
+      "readmePath": "2409-count-days-spent-together/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2409-count-days-spent-together.js",
+          "path": "2409-count-days-spent-together/2409-count-days-spent-together.js",
+          "sha": "a64924f3dd7cb3c8f9f1ac61a14391f4f9f05faa",
+          "lastSyncedAt": "2026-12-14T07:49:42.502Z"
         }
       ]
     },
