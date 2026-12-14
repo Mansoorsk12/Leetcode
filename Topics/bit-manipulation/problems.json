@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-14T07:53:37.660Z",
+  "updatedAt": "2026-12-14T08:01:52.271Z",
   "problems": [
     {
       "frontendId": "67",
@@ -44,6 +44,26 @@
           "path": "0136-single-number/0136-single-number.java",
           "sha": "2e2d796bb2748053aadf7b5cc5bce647f3c5e1dd",
           "lastSyncedAt": "2026-12-14T07:41:47.733Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "231",
+      "title": "Power of Two",
+      "slug": "power-of-two",
+      "problemName": "0231-power-of-two",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/power-of-two/",
+      "folderPath": "0231-power-of-two/",
+      "readmePath": "0231-power-of-two/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0231-power-of-two.js",
+          "path": "0231-power-of-two/0231-power-of-two.js",
+          "sha": "8ce6991c5af58e3d2624cc3b16e9b3468cf3fd85",
+          "lastSyncedAt": "2026-12-14T08:01:52.271Z"
         }
       ]
     },
