@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-14T07:46:22.493Z",
+  "updatedAt": "2026-12-14T07:49:42.502Z",
   "problems": [
     {
       "frontendId": "50",
@@ -84,6 +84,26 @@
           "path": "0268-missing-number/0268-missing-number.js",
           "sha": "7c06b8d06b1edd98458ea63c09beed856f1187ab",
           "lastSyncedAt": "2026-12-14T07:44:15.208Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2409",
+      "title": "Count Days Spent Together",
+      "slug": "count-days-spent-together",
+      "problemName": "2409-count-days-spent-together",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-days-spent-together/",
+      "folderPath": "2409-count-days-spent-together/",
+      "readmePath": "2409-count-days-spent-together/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2409-count-days-spent-together.js",
+          "path": "2409-count-days-spent-together/2409-count-days-spent-together.js",
+          "sha": "a64924f3dd7cb3c8f9f1ac61a14391f4f9f05faa",
+          "lastSyncedAt": "2026-12-14T07:49:42.502Z"
         }
       ]
     },
