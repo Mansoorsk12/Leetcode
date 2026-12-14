@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-14T07:45:53.309Z",
+  "updatedAt": "2026-12-14T07:46:02.893Z",
   "problems": [
     {
       "frontendId": "11",
@@ -164,6 +164,26 @@
           "path": "2000-reverse-prefix-of-word/2000-reverse-prefix-of-word.java",
           "sha": "a643e0ee0d68e03bf4dba5fb8fdc3b565db29880",
           "lastSyncedAt": "2026-12-14T07:41:05.804Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2161",
+      "title": "Partition Array According to Given Pivot",
+      "slug": "partition-array-according-to-given-pivot",
+      "problemName": "2161-partition-array-according-to-given-pivot",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/partition-array-according-to-given-pivot/",
+      "folderPath": "2161-partition-array-according-to-given-pivot/",
+      "readmePath": "2161-partition-array-according-to-given-pivot/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2161-partition-array-according-to-given-pivot.java",
+          "path": "2161-partition-array-according-to-given-pivot/2161-partition-array-according-to-given-pivot.java",
+          "sha": "1a352bee0534fc23ec24031149575572837d0827",
+          "lastSyncedAt": "2026-12-14T07:46:02.893Z"
         }
       ]
     },
