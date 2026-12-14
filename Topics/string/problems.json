@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T07:43:55.478Z",
+  "updatedAt": "2026-12-14T07:44:04.061Z",
   "problems": [
     {
       "frontendId": "58",
@@ -104,6 +104,26 @@
           "path": "2000-reverse-prefix-of-word/2000-reverse-prefix-of-word.java",
           "sha": "a643e0ee0d68e03bf4dba5fb8fdc3b565db29880",
           "lastSyncedAt": "2026-12-14T07:41:05.804Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2418",
+      "title": "Sort the People",
+      "slug": "sort-the-people",
+      "problemName": "2418-sort-the-people",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-the-people/",
+      "folderPath": "2418-sort-the-people/",
+      "readmePath": "2418-sort-the-people/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2418-sort-the-people.js",
+          "path": "2418-sort-the-people/2418-sort-the-people.js",
+          "sha": "0b9e2b658437dab50ff96edd0abd3839b2c9f3a4",
+          "lastSyncedAt": "2026-12-14T07:44:04.061Z"
         }
       ]
     },
