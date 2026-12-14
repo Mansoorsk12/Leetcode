@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-14T08:00:41.766Z",
+  "updatedAt": "2026-12-14T08:02:01.982Z",
   "problems": [
     {
       "frontendId": "11",
@@ -244,6 +244,26 @@
           "path": "0202-happy-number/0202-happy-number.java",
           "sha": "1ba80bd4ab9e6bbf8c5579f306980002fea3874e",
           "lastSyncedAt": "2026-12-14T07:46:22.493Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "283",
+      "title": "Move Zeroes",
+      "slug": "move-zeroes",
+      "problemName": "0283-move-zeroes",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/move-zeroes/",
+      "folderPath": "0283-move-zeroes/",
+      "readmePath": "0283-move-zeroes/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0283-move-zeroes.js",
+          "path": "0283-move-zeroes/0283-move-zeroes.js",
+          "sha": "0568afaf1963b97292a6d0b5dccc2ff8c53b8b9c",
+          "lastSyncedAt": "2026-12-14T08:02:01.982Z"
         }
       ]
     },
