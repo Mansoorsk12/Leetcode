@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-14T07:51:30.106Z",
+  "updatedAt": "2026-12-14T07:59:10.202Z",
   "problems": [
     {
       "frontendId": "53",
@@ -44,6 +44,26 @@
           "path": "0169-majority-element/0169-majority-element.java",
           "sha": "4e24a42759a2190d893bcb911ffc9a6dda910360",
           "lastSyncedAt": "2026-12-14T07:43:01.531Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "912",
+      "title": "Sort an Array",
+      "slug": "sort-an-array",
+      "problemName": "0912-sort-an-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-an-array/",
+      "folderPath": "0912-sort-an-array/",
+      "readmePath": "0912-sort-an-array/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0912-sort-an-array.js",
+          "path": "0912-sort-an-array/0912-sort-an-array.js",
+          "sha": "285ebfa08f8911928f6de85a268666fc31b692d8",
+          "lastSyncedAt": "2026-12-14T07:59:10.202Z"
         }
       ]
     },
