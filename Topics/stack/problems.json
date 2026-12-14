@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "stack",
+    "name": "Stack",
+    "tagId": "15"
+  },
+  "updatedAt": "2026-12-14T07:38:17.346Z",
+  "problems": [
+    {
+      "frontendId": "2000",
+      "title": "Reverse Prefix of Word",
+      "slug": "reverse-prefix-of-word",
+      "problemName": "2000-reverse-prefix-of-word",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-prefix-of-word/",
+      "folderPath": "2000-reverse-prefix-of-word/",
+      "readmePath": "2000-reverse-prefix-of-word/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2000-reverse-prefix-of-word.java",
+          "path": "2000-reverse-prefix-of-word/2000-reverse-prefix-of-word.java",
+          "sha": "a643e0ee0d68e03bf4dba5fb8fdc3b565db29880",
+          "lastSyncedAt": "2026-12-14T07:38:17.346Z"
+        }
+      ]
+    }
+  ]
+}
