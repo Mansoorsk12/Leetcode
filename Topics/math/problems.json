@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-14T07:49:42.502Z",
+  "updatedAt": "2026-12-14T07:50:34.009Z",
   "problems": [
     {
       "frontendId": "50",
@@ -84,6 +84,26 @@
           "path": "0268-missing-number/0268-missing-number.js",
           "sha": "7c06b8d06b1edd98458ea63c09beed856f1187ab",
           "lastSyncedAt": "2026-12-14T07:44:15.208Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2396",
+      "title": "Strictly Palindromic Number",
+      "slug": "strictly-palindromic-number",
+      "problemName": "2396-strictly-palindromic-number",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/strictly-palindromic-number/",
+      "folderPath": "2396-strictly-palindromic-number/",
+      "readmePath": "2396-strictly-palindromic-number/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2396-strictly-palindromic-number.js",
+          "path": "2396-strictly-palindromic-number/2396-strictly-palindromic-number.js",
+          "sha": "6d5f5398c320c5a43857042e1be00fe589509407",
+          "lastSyncedAt": "2026-12-14T07:50:34.009Z"
         }
       ]
     },
