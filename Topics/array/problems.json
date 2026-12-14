@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T07:52:28.577Z",
+  "updatedAt": "2026-12-14T07:52:38.832Z",
   "problems": [
     {
       "frontendId": "1",
@@ -404,6 +404,26 @@
           "path": "0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.java",
           "sha": "28ff73671bc43749e753bb7d2ab51b8c43398591",
           "lastSyncedAt": "2026-12-14T07:41:19.914Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "713",
+      "title": "Subarray Product Less Than K",
+      "slug": "subarray-product-less-than-k",
+      "problemName": "0713-subarray-product-less-than-k",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subarray-product-less-than-k/",
+      "folderPath": "0713-subarray-product-less-than-k/",
+      "readmePath": "0713-subarray-product-less-than-k/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0713-subarray-product-less-than-k.js",
+          "path": "0713-subarray-product-less-than-k/0713-subarray-product-less-than-k.js",
+          "sha": "7316a7c3b3eb5d1f1026f380de9147c77383ba37",
+          "lastSyncedAt": "2026-12-14T07:52:38.832Z"
         }
       ]
     },
