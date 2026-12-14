@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-14T08:02:27.029Z",
+  "updatedAt": "2026-12-14T08:06:21.484Z",
   "problems": [
     {
       "frontendId": "15",
@@ -304,6 +304,26 @@
           "path": "2089-find-target-indices-after-sorting-array/2089-find-target-indices-after-sorting-array.js",
           "sha": "175970d01b4ad8a00873857d1039c36a885d2033",
           "lastSyncedAt": "2026-12-14T07:51:08.622Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2294",
+      "title": "Partition Array Such That Maximum Difference Is K",
+      "slug": "partition-array-such-that-maximum-difference-is-k",
+      "problemName": "2294-partition-array-such-that-maximum-difference-is-k",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/partition-array-such-that-maximum-difference-is-k/",
+      "folderPath": "2294-partition-array-such-that-maximum-difference-is-k/",
+      "readmePath": "2294-partition-array-such-that-maximum-difference-is-k/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2294-partition-array-such-that-maximum-difference-is-k.java",
+          "path": "2294-partition-array-such-that-maximum-difference-is-k/2294-partition-array-such-that-maximum-difference-is-k.java",
+          "sha": "7ec9f520db71cab706cf0ee4e7b5c28a3692d147",
+          "lastSyncedAt": "2026-12-14T08:06:21.484Z"
         }
       ]
     },
