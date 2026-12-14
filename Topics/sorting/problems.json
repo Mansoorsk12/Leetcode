@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-14T07:44:54.904Z",
+  "updatedAt": "2026-12-14T07:50:56.464Z",
   "problems": [
     {
       "frontendId": "15",
@@ -204,6 +204,26 @@
           "path": "2824-count-pairs-whose-sum-is-less-than-target/2824-count-pairs-whose-sum-is-less-than-target.java",
           "sha": "8cf158df89c796c1765f7660cd24c6378fbc5717",
           "lastSyncedAt": "2026-12-14T07:44:54.904Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3886",
+      "title": "Sum of Sortable Integers",
+      "slug": "sum-of-sortable-integers",
+      "problemName": "3886-sum-of-sortable-integers",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-sortable-integers/",
+      "folderPath": "3886-sum-of-sortable-integers/",
+      "readmePath": "3886-sum-of-sortable-integers/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3886-sum-of-sortable-integers.js",
+          "path": "3886-sum-of-sortable-integers/3886-sum-of-sortable-integers.js",
+          "sha": "d7ba4c6ee9e90f21bd94cf54db728eb48a9beea1",
+          "lastSyncedAt": "2026-12-14T07:50:56.464Z"
         }
       ]
     }
