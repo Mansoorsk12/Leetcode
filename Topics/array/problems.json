@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T07:43:26.470Z",
+  "updatedAt": "2026-12-14T07:44:04.061Z",
   "problems": [
     {
       "frontendId": "11",
@@ -264,6 +264,26 @@
           "path": "2295-replace-elements-in-an-array/2295-replace-elements-in-an-array.java",
           "sha": "31bba1fa18350c48429d3d7dca5073adcd422eae",
           "lastSyncedAt": "2026-12-14T07:40:57.803Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2418",
+      "title": "Sort the People",
+      "slug": "sort-the-people",
+      "problemName": "2418-sort-the-people",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-the-people/",
+      "folderPath": "2418-sort-the-people/",
+      "readmePath": "2418-sort-the-people/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2418-sort-the-people.js",
+          "path": "2418-sort-the-people/2418-sort-the-people.js",
+          "sha": "0b9e2b658437dab50ff96edd0abd3839b2c9f3a4",
+          "lastSyncedAt": "2026-12-14T07:44:04.061Z"
         }
       ]
     },
