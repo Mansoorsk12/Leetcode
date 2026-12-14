@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T07:52:38.832Z",
+  "updatedAt": "2026-12-14T07:52:51.074Z",
   "problems": [
     {
       "frontendId": "1",
@@ -444,6 +444,26 @@
           "path": "0724-find-pivot-index/0724-find-pivot-index.java",
           "sha": "52a58c29c6402a246d29530ecbee47689766201f",
           "lastSyncedAt": "2026-12-14T07:50:05.615Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "904",
+      "title": "Fruit Into Baskets",
+      "slug": "fruit-into-baskets",
+      "problemName": "0904-fruit-into-baskets",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/fruit-into-baskets/",
+      "folderPath": "0904-fruit-into-baskets/",
+      "readmePath": "0904-fruit-into-baskets/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0904-fruit-into-baskets.js",
+          "path": "0904-fruit-into-baskets/0904-fruit-into-baskets.js",
+          "sha": "9b3d3c00b09882bd45286d5c4d1b5447c950acf9",
+          "lastSyncedAt": "2026-12-14T07:52:51.074Z"
         }
       ]
     },
