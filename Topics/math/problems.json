@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-14T08:02:20.378Z",
+  "updatedAt": "2026-12-14T08:02:41.127Z",
   "problems": [
     {
       "frontendId": "50",
@@ -404,6 +404,26 @@
           "path": "3723-maximize-sum-of-squares-of-digits/3723-maximize-sum-of-squares-of-digits.js",
           "sha": "78e204f7ce25b94eabfecb9989617648767f94a3",
           "lastSyncedAt": "2026-12-14T07:53:10.196Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3870",
+      "title": "Count Commas in Range",
+      "slug": "count-commas-in-range",
+      "problemName": "3870-count-commas-in-range",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-commas-in-range/",
+      "folderPath": "3870-count-commas-in-range/",
+      "readmePath": "3870-count-commas-in-range/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3870-count-commas-in-range.js",
+          "path": "3870-count-commas-in-range/3870-count-commas-in-range.js",
+          "sha": "b4543495515beb6d07fc68f4a7368260f9651395",
+          "lastSyncedAt": "2026-12-14T08:02:41.127Z"
         }
       ]
     },
