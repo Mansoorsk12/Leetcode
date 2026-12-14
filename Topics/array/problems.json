@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T08:03:45.394Z",
+  "updatedAt": "2026-12-14T08:04:07.268Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1384,6 +1384,26 @@
           "path": "3683-earliest-time-to-finish-one-task/3683-earliest-time-to-finish-one-task.java",
           "sha": "b108105d210c13fd36dacef853943fd5c5299200",
           "lastSyncedAt": "2026-12-14T07:41:12.171Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3718",
+      "title": "Smallest Missing Multiple of K",
+      "slug": "smallest-missing-multiple-of-k",
+      "problemName": "3718-smallest-missing-multiple-of-k",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-missing-multiple-of-k/",
+      "folderPath": "3718-smallest-missing-multiple-of-k/",
+      "readmePath": "3718-smallest-missing-multiple-of-k/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3718-smallest-missing-multiple-of-k.js",
+          "path": "3718-smallest-missing-multiple-of-k/3718-smallest-missing-multiple-of-k.js",
+          "sha": "843a9551e0fcd1557ef208a56338213e3a0415ff",
+          "lastSyncedAt": "2026-12-14T08:04:07.268Z"
         }
       ]
     },
