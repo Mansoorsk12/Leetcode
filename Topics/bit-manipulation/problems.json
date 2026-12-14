@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-14T07:48:42.838Z",
+  "updatedAt": "2026-12-14T07:50:26.693Z",
   "problems": [
     {
       "frontendId": "67",
@@ -64,6 +64,26 @@
           "path": "0268-missing-number/0268-missing-number.js",
           "sha": "7c06b8d06b1edd98458ea63c09beed856f1187ab",
           "lastSyncedAt": "2026-12-14T07:44:15.208Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3644",
+      "title": "Maximum K to Sort a Permutation",
+      "slug": "maximum-k-to-sort-a-permutation",
+      "problemName": "3644-maximum-k-to-sort-a-permutation",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-k-to-sort-a-permutation/",
+      "folderPath": "3644-maximum-k-to-sort-a-permutation/",
+      "readmePath": "3644-maximum-k-to-sort-a-permutation/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3644-maximum-k-to-sort-a-permutation.js",
+          "path": "3644-maximum-k-to-sort-a-permutation/3644-maximum-k-to-sort-a-permutation.js",
+          "sha": "25cbd4ffc3ed42b49c0f5080627a4231cb3a4262",
+          "lastSyncedAt": "2026-12-14T07:50:26.693Z"
         }
       ]
     },
