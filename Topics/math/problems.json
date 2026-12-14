@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-14T08:09:04.988Z",
+  "updatedAt": "2026-12-14T08:11:20.829Z",
   "problems": [
     {
       "frontendId": "7",
@@ -124,6 +124,26 @@
           "path": "0050-powx-n/0050-powx-n.java",
           "sha": "ed0b53195db39eab858d99412d7c05ab5df686ca",
           "lastSyncedAt": "2026-12-14T07:40:50.399Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "62",
+      "title": "Unique Paths",
+      "slug": "unique-paths",
+      "problemName": "0062-unique-paths",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-paths/",
+      "folderPath": "0062-unique-paths/",
+      "readmePath": "0062-unique-paths/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0062-unique-paths.cpp",
+          "path": "0062-unique-paths/0062-unique-paths.cpp",
+          "sha": "63f0f0ca3e40e0a8399019e75b87300ab6256dc1",
+          "lastSyncedAt": "2026-12-14T08:11:20.829Z"
         }
       ]
     },
