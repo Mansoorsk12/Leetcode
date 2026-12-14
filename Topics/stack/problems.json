@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-14T07:56:13.160Z",
+  "updatedAt": "2026-12-14T07:56:22.283Z",
   "problems": [
     {
       "frontendId": "20",
@@ -44,6 +44,26 @@
           "path": "0032-longest-valid-parentheses/0032-longest-valid-parentheses.js",
           "sha": "59d9a3bcb06d5e263b20bc894d03b8ad9f115c4f",
           "lastSyncedAt": "2026-12-14T07:55:20.694Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "155",
+      "title": "Min Stack",
+      "slug": "min-stack",
+      "problemName": "0155-min-stack",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/min-stack/",
+      "folderPath": "0155-min-stack/",
+      "readmePath": "0155-min-stack/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0155-min-stack.js",
+          "path": "0155-min-stack/0155-min-stack.js",
+          "sha": "7d800a96fb52e53c6958d131784d0a7468d48d24",
+          "lastSyncedAt": "2026-12-14T07:56:22.283Z"
         }
       ]
     },
