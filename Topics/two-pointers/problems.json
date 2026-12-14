@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-14T07:46:02.893Z",
+  "updatedAt": "2026-12-14T07:46:12.337Z",
   "problems": [
     {
       "frontendId": "11",
@@ -204,6 +204,26 @@
           "path": "2824-count-pairs-whose-sum-is-less-than-target/2824-count-pairs-whose-sum-is-less-than-target.java",
           "sha": "8cf158df89c796c1765f7660cd24c6378fbc5717",
           "lastSyncedAt": "2026-12-14T07:44:54.904Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2938",
+      "title": "Separate Black and White Balls",
+      "slug": "separate-black-and-white-balls",
+      "problemName": "2938-separate-black-and-white-balls",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/separate-black-and-white-balls/",
+      "folderPath": "2938-separate-black-and-white-balls/",
+      "readmePath": "2938-separate-black-and-white-balls/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2938-separate-black-and-white-balls.java",
+          "path": "2938-separate-black-and-white-balls/2938-separate-black-and-white-balls.java",
+          "sha": "56a93b2670d75fa8c17777966da42b4eafbc0397",
+          "lastSyncedAt": "2026-12-14T07:46:12.337Z"
         }
       ]
     },
