@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T07:55:43.195Z",
+  "updatedAt": "2026-12-14T07:55:52.188Z",
   "problems": [
     {
       "frontendId": "3",
@@ -304,6 +304,26 @@
           "path": "1021-remove-outermost-parentheses/1021-remove-outermost-parentheses.js",
           "sha": "ac0bbc4f6a7dea4d74adfa2eb685d02060fe6094",
           "lastSyncedAt": "2026-12-14T07:54:25.607Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1111",
+      "title": "Maximum Nesting Depth of Two Valid Parentheses Strings",
+      "slug": "maximum-nesting-depth-of-two-valid-parentheses-strings",
+      "problemName": "1111-maximum-nesting-depth-of-two-valid-parentheses-strings",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-nesting-depth-of-two-valid-parentheses-strings/",
+      "folderPath": "1111-maximum-nesting-depth-of-two-valid-parentheses-strings/",
+      "readmePath": "1111-maximum-nesting-depth-of-two-valid-parentheses-strings/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1111-maximum-nesting-depth-of-two-valid-parentheses-strings.js",
+          "path": "1111-maximum-nesting-depth-of-two-valid-parentheses-strings/1111-maximum-nesting-depth-of-two-valid-parentheses-strings.js",
+          "sha": "f7ac0bb53debac0a40839003f710c4cd74be0ab0",
+          "lastSyncedAt": "2026-12-14T07:55:52.188Z"
         }
       ]
     },
