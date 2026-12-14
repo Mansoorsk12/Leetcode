@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T07:44:37.475Z",
+  "updatedAt": "2026-12-14T07:44:49.467Z",
   "problems": [
     {
       "frontendId": "58",
@@ -164,6 +164,26 @@
           "path": "2942-find-words-containing-character/2942-find-words-containing-character.java",
           "sha": "c2bcff810c6b60c5add8b345ce88f5d41d6173b1",
           "lastSyncedAt": "2026-12-14T07:44:30.397Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3110",
+      "title": "Score of a String",
+      "slug": "score-of-a-string",
+      "problemName": "3110-score-of-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/score-of-a-string/",
+      "folderPath": "3110-score-of-a-string/",
+      "readmePath": "3110-score-of-a-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3110-score-of-a-string.java",
+          "path": "3110-score-of-a-string/3110-score-of-a-string.java",
+          "sha": "e61f756b671e807004fdfc068c20a38aa365c16e",
+          "lastSyncedAt": "2026-12-14T07:44:49.467Z"
         }
       ]
     },
