@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "dancing-links",
+    "name": "Dancing Links",
+    "tagId": "122035"
+  },
+  "updatedAt": "2026-12-14T08:07:59.183Z",
+  "problems": [
+    {
+      "frontendId": "37",
+      "title": "Sudoku Solver",
+      "slug": "sudoku-solver",
+      "problemName": "0037-sudoku-solver",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/sudoku-solver/",
+      "folderPath": "0037-sudoku-solver/",
+      "readmePath": "0037-sudoku-solver/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0037-sudoku-solver.java",
+          "path": "0037-sudoku-solver/0037-sudoku-solver.java",
+          "sha": "17e19318a84a0bd0856a6d7fab8e016234a5edc8",
+          "lastSyncedAt": "2026-12-14T08:07:59.183Z"
+        }
+      ]
+    }
+  ]
+}
