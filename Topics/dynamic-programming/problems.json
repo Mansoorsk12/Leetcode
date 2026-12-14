@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-14T08:03:19.620Z",
+  "updatedAt": "2026-12-14T08:04:22.457Z",
   "problems": [
     {
       "frontendId": "22",
@@ -124,6 +124,26 @@
           "path": "0392-is-subsequence/0392-is-subsequence.java",
           "sha": "40fa56a579473f3e276acb391cc0c9a4edabb3c5",
           "lastSyncedAt": "2026-12-14T07:47:03.607Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "509",
+      "title": "Fibonacci Number",
+      "slug": "fibonacci-number",
+      "problemName": "0509-fibonacci-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/fibonacci-number/",
+      "folderPath": "0509-fibonacci-number/",
+      "readmePath": "0509-fibonacci-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0509-fibonacci-number.java",
+          "path": "0509-fibonacci-number/0509-fibonacci-number.java",
+          "sha": "f8277167a3fc715227645db1572641f216fa4bd2",
+          "lastSyncedAt": "2026-12-14T08:04:22.457Z"
         }
       ]
     },
