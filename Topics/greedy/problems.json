@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-14T07:54:47.073Z",
+  "updatedAt": "2026-12-14T07:55:06.677Z",
   "problems": [
     {
       "frontendId": "11",
@@ -24,6 +24,26 @@
           "path": "0011-container-with-most-water/0011-container-with-most-water.java",
           "sha": "45a5cd7cdea374ced950600ea1fa205309757579",
           "lastSyncedAt": "2026-12-14T07:42:04.452Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "678",
+      "title": "Valid Parenthesis String",
+      "slug": "valid-parenthesis-string",
+      "problemName": "0678-valid-parenthesis-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-parenthesis-string/",
+      "folderPath": "0678-valid-parenthesis-string/",
+      "readmePath": "0678-valid-parenthesis-string/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0678-valid-parenthesis-string.js",
+          "path": "0678-valid-parenthesis-string/0678-valid-parenthesis-string.js",
+          "sha": "d31ee13536bbcd755edeca37c548cd09b348f8a4",
+          "lastSyncedAt": "2026-12-14T07:55:06.677Z"
         }
       ]
     },
