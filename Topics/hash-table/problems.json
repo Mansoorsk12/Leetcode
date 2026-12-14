@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-14T08:08:53.680Z",
+  "updatedAt": "2026-12-14T08:10:18.025Z",
   "problems": [
     {
       "frontendId": "1",
@@ -164,6 +164,26 @@
           "path": "0049-group-anagrams/0049-group-anagrams.java",
           "sha": "447b7f00813e6305bdc9192bb08fd076c6d7d238",
           "lastSyncedAt": "2026-12-14T08:06:51.855Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "142",
+      "title": "Linked List Cycle II",
+      "slug": "linked-list-cycle-ii",
+      "problemName": "0142-linked-list-cycle-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/linked-list-cycle-ii/",
+      "folderPath": "0142-linked-list-cycle-ii/",
+      "readmePath": "0142-linked-list-cycle-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0142-linked-list-cycle-ii.cpp",
+          "path": "0142-linked-list-cycle-ii/0142-linked-list-cycle-ii.cpp",
+          "sha": "bfb8f7a0c0512684a3ed9b9bc4f3f5aa321ebeb2",
+          "lastSyncedAt": "2026-12-14T08:10:18.025Z"
         }
       ]
     },
