@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T08:13:12.924Z",
+  "updatedAt": "2026-12-14T08:13:23.312Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1204,6 +1204,26 @@
           "path": "0977-squares-of-a-sorted-array/0977-squares-of-a-sorted-array.js",
           "sha": "b9a1cebd54cd6b5f8a09584243576d0ae34cf18a",
           "lastSyncedAt": "2026-12-14T08:02:11.436Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1046",
+      "title": "Last Stone Weight",
+      "slug": "last-stone-weight",
+      "problemName": "1046-last-stone-weight",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/last-stone-weight/",
+      "folderPath": "1046-last-stone-weight/",
+      "readmePath": "1046-last-stone-weight/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1046-last-stone-weight.cpp",
+          "path": "1046-last-stone-weight/1046-last-stone-weight.cpp",
+          "sha": "3224d7b16515ba1bb227bb7fe6b7320a50c23ca5",
+          "lastSyncedAt": "2026-12-14T08:13:23.312Z"
         }
       ]
     },
