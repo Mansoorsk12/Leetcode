@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-14T07:46:12.337Z",
+  "updatedAt": "2026-12-14T07:53:10.196Z",
   "problems": [
     {
       "frontendId": "11",
@@ -44,6 +44,26 @@
           "path": "2938-separate-black-and-white-balls/2938-separate-black-and-white-balls.java",
           "sha": "56a93b2670d75fa8c17777966da42b4eafbc0397",
           "lastSyncedAt": "2026-12-14T07:46:12.337Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3723",
+      "title": "Maximize Sum of Squares of Digits",
+      "slug": "maximize-sum-of-squares-of-digits",
+      "problemName": "3723-maximize-sum-of-squares-of-digits",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximize-sum-of-squares-of-digits/",
+      "folderPath": "3723-maximize-sum-of-squares-of-digits/",
+      "readmePath": "3723-maximize-sum-of-squares-of-digits/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3723-maximize-sum-of-squares-of-digits.js",
+          "path": "3723-maximize-sum-of-squares-of-digits/3723-maximize-sum-of-squares-of-digits.js",
+          "sha": "78e204f7ce25b94eabfecb9989617648767f94a3",
+          "lastSyncedAt": "2026-12-14T07:53:10.196Z"
         }
       ]
     }
