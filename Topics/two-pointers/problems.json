@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-14T07:46:22.493Z",
+  "updatedAt": "2026-12-14T07:46:36.737Z",
   "problems": [
     {
       "frontendId": "11",
@@ -244,6 +244,26 @@
           "path": "2938-separate-black-and-white-balls/2938-separate-black-and-white-balls.java",
           "sha": "56a93b2670d75fa8c17777966da42b4eafbc0397",
           "lastSyncedAt": "2026-12-14T07:46:12.337Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3775",
+      "title": "Reverse Words With Same Vowel Count",
+      "slug": "reverse-words-with-same-vowel-count",
+      "problemName": "3775-reverse-words-with-same-vowel-count",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-words-with-same-vowel-count/",
+      "folderPath": "3775-reverse-words-with-same-vowel-count/",
+      "readmePath": "3775-reverse-words-with-same-vowel-count/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3775-reverse-words-with-same-vowel-count.java",
+          "path": "3775-reverse-words-with-same-vowel-count/3775-reverse-words-with-same-vowel-count.java",
+          "sha": "8ec1db56c7b54d26e61e1166717b3b8b2b653d88",
+          "lastSyncedAt": "2026-12-14T07:46:36.737Z"
         }
       ]
     },
