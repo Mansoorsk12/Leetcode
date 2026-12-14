@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-14T07:39:07.529Z",
+  "updatedAt": "2026-12-14T07:40:50.399Z",
   "problems": [
     {
       "frontendId": "50",
@@ -23,7 +23,7 @@
           "filename": "0050-powx-n.java",
           "path": "0050-powx-n/0050-powx-n.java",
           "sha": "ed0b53195db39eab858d99412d7c05ab5df686ca",
-          "lastSyncedAt": "2026-12-14T07:38:00.259Z"
+          "lastSyncedAt": "2026-12-14T07:40:50.399Z"
         }
       ]
     },
