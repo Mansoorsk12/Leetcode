@@ -5,8 +5,28 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-14T07:49:12.523Z",
+  "updatedAt": "2026-12-14T07:49:29.425Z",
   "problems": [
+    {
+      "frontendId": "1254",
+      "title": "Number of Closed Islands",
+      "slug": "number-of-closed-islands",
+      "problemName": "1254-number-of-closed-islands",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-closed-islands/",
+      "folderPath": "1254-number-of-closed-islands/",
+      "readmePath": "1254-number-of-closed-islands/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1254-number-of-closed-islands.js",
+          "path": "1254-number-of-closed-islands/1254-number-of-closed-islands.js",
+          "sha": "57d737b7f451045fe87f328edb446ad3477eca51",
+          "lastSyncedAt": "2026-12-14T07:49:29.425Z"
+        }
+      ]
+    },
     {
       "frontendId": "3619",
       "title": "Count Islands With Total Value Divisible by K",
