@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-14T08:08:44.146Z",
+  "updatedAt": "2026-12-14T08:11:09.471Z",
   "problems": [
     {
       "frontendId": "15",
@@ -104,6 +104,26 @@
           "path": "0049-group-anagrams/0049-group-anagrams.java",
           "sha": "447b7f00813e6305bdc9192bb08fd076c6d7d238",
           "lastSyncedAt": "2026-12-14T08:06:51.855Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "56",
+      "title": "Merge Intervals",
+      "slug": "merge-intervals",
+      "problemName": "0056-merge-intervals",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-intervals/",
+      "folderPath": "0056-merge-intervals/",
+      "readmePath": "0056-merge-intervals/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0056-merge-intervals.cpp",
+          "path": "0056-merge-intervals/0056-merge-intervals.cpp",
+          "sha": "e1bf84c9cf425391e61fd2330d32f8a0ed0a0a9b",
+          "lastSyncedAt": "2026-12-14T08:11:09.471Z"
         }
       ]
     },
