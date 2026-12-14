@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-14T08:12:20.064Z",
+  "updatedAt": "2026-12-14T08:12:43.668Z",
   "problems": [
     {
       "frontendId": "5",
@@ -264,6 +264,26 @@
           "path": "0678-valid-parenthesis-string/0678-valid-parenthesis-string.js",
           "sha": "d31ee13536bbcd755edeca37c548cd09b348f8a4",
           "lastSyncedAt": "2026-12-14T07:55:06.677Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1143",
+      "title": "Longest Common Subsequence",
+      "slug": "longest-common-subsequence",
+      "problemName": "1143-longest-common-subsequence",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-common-subsequence/",
+      "folderPath": "1143-longest-common-subsequence/",
+      "readmePath": "1143-longest-common-subsequence/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1143-longest-common-subsequence.cpp",
+          "path": "1143-longest-common-subsequence/1143-longest-common-subsequence.cpp",
+          "sha": "c9251f031bae9acb363b35866a5fd01ef22aed33",
+          "lastSyncedAt": "2026-12-14T08:12:43.668Z"
         }
       ]
     },
