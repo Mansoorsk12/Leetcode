@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T05:46:49.539Z",
+  "updatedAt": "2026-12-15T15:37:46.321Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2004,6 +2004,26 @@
           "path": "3665-twisted-mirror-path-count/3665-twisted-mirror-path-count.java",
           "sha": "af68bac6ec01c6b31d417751631e9963d940ddd8",
           "lastSyncedAt": "2026-12-14T07:47:51.194Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3668",
+      "title": "Restore Finishing Order",
+      "slug": "restore-finishing-order",
+      "problemName": "3668-restore-finishing-order",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/restore-finishing-order/",
+      "folderPath": "3668-restore-finishing-order/",
+      "readmePath": "3668-restore-finishing-order/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3668-restore-finishing-order.java",
+          "path": "3668-restore-finishing-order/3668-restore-finishing-order.java",
+          "sha": "7a36fc0cdba7fb49d6b8b5395827fee2c8707da4",
+          "lastSyncedAt": "2026-12-15T15:37:46.321Z"
         }
       ]
     },
