@@ -5,8 +5,28 @@
     "name": "Bucket Sort",
     "tagId": "61060"
   },
-  "updatedAt": "2026-12-14T07:59:10.202Z",
+  "updatedAt": "2026-12-15T05:46:49.539Z",
   "problems": [
+    {
+      "frontendId": "347",
+      "title": "Top K Frequent Elements",
+      "slug": "top-k-frequent-elements",
+      "problemName": "0347-top-k-frequent-elements",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/top-k-frequent-elements/",
+      "folderPath": "0347-top-k-frequent-elements/",
+      "readmePath": "0347-top-k-frequent-elements/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0347-top-k-frequent-elements.java",
+          "path": "0347-top-k-frequent-elements/0347-top-k-frequent-elements.java",
+          "sha": "52d8b9225cefc63f8dc40eb8a4056ebd6c3433d3",
+          "lastSyncedAt": "2026-12-15T05:46:49.539Z"
+        }
+      ]
+    },
     {
       "frontendId": "912",
       "title": "Sort an Array",
