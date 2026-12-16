@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-15T05:46:49.539Z",
+  "updatedAt": "2026-12-16T03:15:07.183Z",
   "problems": [
     {
       "frontendId": "169",
@@ -124,6 +124,26 @@
           "path": "2014-longest-subsequence-repeated-k-times/2014-longest-subsequence-repeated-k-times.java",
           "sha": "42bf419e9da84fa9904615df77c37484e3a5a8df",
           "lastSyncedAt": "2026-12-14T08:05:56.336Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3005",
+      "title": "Count Elements With Maximum Frequency",
+      "slug": "count-elements-with-maximum-frequency",
+      "problemName": "3005-count-elements-with-maximum-frequency",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-elements-with-maximum-frequency/",
+      "folderPath": "3005-count-elements-with-maximum-frequency/",
+      "readmePath": "3005-count-elements-with-maximum-frequency/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3005-count-elements-with-maximum-frequency.java",
+          "path": "3005-count-elements-with-maximum-frequency/3005-count-elements-with-maximum-frequency.java",
+          "sha": "0dc0dc7b545c855245aa23394a7dadb77329d6c2",
+          "lastSyncedAt": "2026-12-16T03:15:07.183Z"
         }
       ]
     }
