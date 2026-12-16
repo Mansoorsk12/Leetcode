@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 198 | 89 | 86 | 23 |
+| 199 | 90 | 86 | 23 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 25 days | 142 |
+| 2 days | 25 days | 143 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-26 | 1 |
 | 2026-11-28 | 1 |
 | 2026-11-29 | 1 |
 | 2026-11-30 | 1 |
@@ -29,14 +28,15 @@ Contains topicwise list of solved problems.
 | 2026-12-10 | 1 |
 | 2026-12-13 | 1 |
 | 2026-12-15 | 2 |
+| 2026-12-16 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 110 | 56% |
+| Array | 111 | 56% |
 | String | 59 | 30% |
-| Hash Table | 40 | 20% |
+| Hash Table | 41 | 21% |
 | Math | 40 | 20% |
 | Two Pointers | 37 | 19% |
 | Sorting | 28 | 14% |
@@ -50,7 +50,7 @@ Contains topicwise list of solved problems.
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 1 |
-| [Array](Topics/array/) | 110 |
+| [Array](Topics/array/) | 111 |
 | [Backtracking](Topics/backtracking/) | 9 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 3 |
 | [Binary Search](Topics/binary-search/) | 22 |
@@ -65,7 +65,7 @@ Contains topicwise list of solved problems.
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Bucket Sort](Topics/bucket-sort/) | 2 |
 | [Combinatorics](Topics/combinatorics/) | 3 |
-| [Counting](Topics/counting/) | 6 |
+| [Counting](Topics/counting/) | 7 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
 | [Dancing Links](Topics/dancing-links/) | 1 |
 | [Depth-First Search](Topics/depth-first-search/) | 6 |
@@ -78,7 +78,7 @@ Contains topicwise list of solved problems.
 | [Geometry](Topics/geometry/) | 3 |
 | [Graph Theory](Topics/graph/) | 1 |
 | [Greedy](Topics/greedy/) | 14 |
-| [Hash Table](Topics/hash-table/) | 40 |
+| [Hash Table](Topics/hash-table/) | 41 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 6 |
