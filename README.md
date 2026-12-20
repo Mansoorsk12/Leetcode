@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 200 | 91 | 86 | 23 |
+| 201 | 92 | 86 | 23 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 25 days | 144 |
+| 2 days | 25 days | 145 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-29 | 1 |
 | 2026-11-30 | 1 |
 | 2026-12-02 | 1 |
 | 2026-12-04 | 1 |
@@ -29,14 +28,15 @@ Contains topicwise list of solved problems.
 | 2026-12-15 | 2 |
 | 2026-12-16 | 1 |
 | 2026-12-19 | 1 |
+| 2026-12-20 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 112 | 56% |
-| String | 60 | 30% |
-| Hash Table | 41 | 21% |
+| String | 61 | 30% |
+| Hash Table | 42 | 21% |
 | Math | 40 | 20% |
 | Two Pointers | 38 | 19% |
 | Sorting | 28 | 14% |
@@ -78,7 +78,7 @@ Contains topicwise list of solved problems.
 | [Geometry](Topics/geometry/) | 3 |
 | [Graph Theory](Topics/graph/) | 1 |
 | [Greedy](Topics/greedy/) | 14 |
-| [Hash Table](Topics/hash-table/) | 41 |
+| [Hash Table](Topics/hash-table/) | 42 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 6 |
@@ -108,7 +108,7 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 9 |
 | [Sorting](Topics/sorting/) | 28 |
 | [Stack](Topics/stack/) | 16 |
-| [String](Topics/string/) | 60 |
+| [String](Topics/string/) | 61 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tree](Topics/tree/) | 5 |
 | [Trie](Topics/trie/) | 1 |
