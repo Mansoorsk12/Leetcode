@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-20T06:17:02.161Z",
+  "updatedAt": "2026-12-23T09:07:15.067Z",
   "problems": [
     {
       "frontendId": "1",
@@ -257,6 +257,14 @@
       "folderPath": "0217-contains-duplicate/",
       "readmePath": "0217-contains-duplicate/README.md",
       "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0217-contains-duplicate.java",
+          "path": "0217-contains-duplicate/0217-contains-duplicate.java",
+          "sha": "da715f202cc0214488bc208a6b0d090d85d101f3",
+          "lastSyncedAt": "2026-12-23T09:07:15.067Z"
+        },
         {
           "language": "JavaScript",
           "extension": ".js",
