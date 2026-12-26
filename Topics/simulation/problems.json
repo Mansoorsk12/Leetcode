@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-14T08:17:34.992Z",
+  "updatedAt": "2026-12-26T16:09:59.363Z",
   "problems": [
     {
       "frontendId": "54",
@@ -224,6 +224,26 @@
           "path": "3775-reverse-words-with-same-vowel-count/3775-reverse-words-with-same-vowel-count.java",
           "sha": "8ec1db56c7b54d26e61e1166717b3b8b2b653d88",
           "lastSyncedAt": "2026-12-14T07:46:36.737Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3842",
+      "title": "Toggle Light Bulbs",
+      "slug": "toggle-light-bulbs",
+      "problemName": "3842-toggle-light-bulbs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/toggle-light-bulbs/",
+      "folderPath": "3842-toggle-light-bulbs/",
+      "readmePath": "3842-toggle-light-bulbs/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3842-toggle-light-bulbs.java",
+          "path": "3842-toggle-light-bulbs/3842-toggle-light-bulbs.java",
+          "sha": "008c9a9c96c47d37c00a55792f4bf59c644b5217",
+          "lastSyncedAt": "2026-12-26T16:09:59.363Z"
         }
       ]
     }
