@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 202 | 93 | 86 | 23 |
+| 203 | 94 | 86 | 23 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 25 days | 146 |
+| 2 days | 25 days | 147 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-02 | 1 |
 | 2026-12-04 | 1 |
 | 2026-12-05 | 1 |
 | 2026-12-06 | 1 |
@@ -29,15 +28,16 @@ Contains topicwise list of solved problems.
 | 2026-12-19 | 1 |
 | 2026-12-20 | 1 |
 | 2026-12-26 | 1 |
+| 2026-12-27 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 113 | 56% |
-| String | 61 | 30% |
+| String | 62 | 31% |
 | Hash Table | 43 | 21% |
-| Math | 40 | 20% |
+| Math | 41 | 20% |
 | Two Pointers | 38 | 19% |
 | Sorting | 29 | 14% |
 | Dynamic Programming | 26 | 13% |
@@ -84,7 +84,7 @@ Contains topicwise list of solved problems.
 | [Linked List](Topics/linked-list/) | 6 |
 | [Longest Common Subsequence](Topics/longest-common-subsequence/) | 1 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 40 |
+| [Math](Topics/math/) | 41 |
 | [Matrix](Topics/matrix/) | 13 |
 | [Memoization](Topics/memoization/) | 3 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
@@ -104,11 +104,11 @@ Contains topicwise list of solved problems.
 | [Segment Tree](Topics/segment-tree/) | 4 |
 | [Shortest Path](Topics/shortest-path/) | 1 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
-| [Simulation](Topics/simulation/) | 12 |
+| [Simulation](Topics/simulation/) | 13 |
 | [Sliding Window](Topics/sliding-window/) | 9 |
 | [Sorting](Topics/sorting/) | 29 |
 | [Stack](Topics/stack/) | 16 |
-| [String](Topics/string/) | 61 |
+| [String](Topics/string/) | 62 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tree](Topics/tree/) | 5 |
 | [Trie](Topics/trie/) | 1 |
