@@ -5,8 +5,28 @@
     "name": "Graph Theory",
     "tagId": "24"
   },
-  "updatedAt": "2026-12-14T07:48:00.565Z",
+  "updatedAt": "2026-12-31T17:28:46.632Z",
   "problems": [
+    {
+      "frontendId": "1791",
+      "title": "Find Center of Star Graph",
+      "slug": "find-center-of-star-graph",
+      "problemName": "1791-find-center-of-star-graph",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-center-of-star-graph/",
+      "folderPath": "1791-find-center-of-star-graph/",
+      "readmePath": "1791-find-center-of-star-graph/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1791-find-center-of-star-graph.java",
+          "path": "1791-find-center-of-star-graph/1791-find-center-of-star-graph.java",
+          "sha": "7e6fb36646b9dc5f3abf9e51aeb65c7b2e752740",
+          "lastSyncedAt": "2026-12-31T17:28:46.632Z"
+        }
+      ]
+    },
     {
       "frontendId": "3970",
       "title": "Shortest Path With At Most K Consecutive Identical Characters",
