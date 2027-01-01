@@ -5,18 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 203 | 94 | 86 | 23 |
+| 205 | 96 | 86 | 23 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 25 days | 147 |
+| 2 days | 25 days | 149 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-04 | 1 |
-| 2026-12-05 | 1 |
 | 2026-12-06 | 1 |
 | 2026-12-07 | 1 |
 | 2026-12-08 | 1 |
@@ -29,19 +27,21 @@ Contains topicwise list of solved problems.
 | 2026-12-20 | 1 |
 | 2026-12-26 | 1 |
 | 2026-12-27 | 1 |
+| 2026-12-31 | 1 |
+| 2027-01-01 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 113 | 56% |
-| String | 62 | 31% |
+| Array | 113 | 55% |
+| String | 62 | 30% |
 | Hash Table | 43 | 21% |
 | Math | 41 | 20% |
 | Two Pointers | 38 | 19% |
 | Sorting | 29 | 14% |
 | Dynamic Programming | 26 | 13% |
-| Binary Search | 22 | 11% |
+| Binary Search | 23 | 11% |
 | Stack | 16 | 8% |
 | Greedy | 14 | 7% |
 
@@ -53,7 +53,7 @@ Contains topicwise list of solved problems.
 | [Array](Topics/array/) | 113 |
 | [Backtracking](Topics/backtracking/) | 9 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 3 |
-| [Binary Search](Topics/binary-search/) | 22 |
+| [Binary Search](Topics/binary-search/) | 23 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 1 |
 | [Binary Tree](Topics/binary-tree/) | 4 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 9 |
@@ -76,10 +76,11 @@ Contains topicwise list of solved problems.
 | [Fermat's Little Theorem](Topics/fermats-little-theorem/) | 1 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 4 |
 | [Geometry](Topics/geometry/) | 3 |
-| [Graph Theory](Topics/graph/) | 1 |
+| [Graph Theory](Topics/graph/) | 2 |
 | [Greedy](Topics/greedy/) | 14 |
 | [Hash Table](Topics/hash-table/) | 43 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
+| [Interactive](Topics/interactive/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 6 |
 | [Longest Common Subsequence](Topics/longest-common-subsequence/) | 1 |
