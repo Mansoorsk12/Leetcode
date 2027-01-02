@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-30T15:27:47.964Z",
+  "updatedAt": "2027-01-02T17:19:58.878Z",
   "problems": [
     {
       "frontendId": "3",
@@ -785,6 +785,14 @@
       "folderPath": "1796-second-largest-digit-in-a-string/",
       "readmePath": "1796-second-largest-digit-in-a-string/README.md",
       "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1796-second-largest-digit-in-a-string.java",
+          "path": "1796-second-largest-digit-in-a-string/1796-second-largest-digit-in-a-string.java",
+          "sha": "03c2077cee301cc05a09d83859a68786bd330dd3",
+          "lastSyncedAt": "2027-01-02T17:19:58.878Z"
+        },
         {
           "language": "JavaScript",
           "extension": ".js",
